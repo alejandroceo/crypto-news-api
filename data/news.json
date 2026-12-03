@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T06:24:50.692775+00:00",
-  "count": 115,
+  "updated_at": "2026-12-03T10:53:16.072620+00:00",
+  "count": 125,
   "sources": [
     "coindesk",
     "cointelegraph",
@@ -11,31 +11,877 @@
   ],
   "items": [
     {
+      "id": "83bb6b889fd8",
+      "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+      "source": "theblock",
+      "published": "2026-12-03T10:45:13+00:00",
+      "summary": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
+      "title_es": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread"
+    },
+    {
+      "id": "aaf32088fba6",
+      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+      "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+      "source": "coindesk",
+      "published": "2026-12-03T10:27:34+00:00",
+      "summary": "",
+      "title_es": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000"
+    },
+    {
+      "id": "37bbf3cfc2f3",
+      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+      "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+      "source": "decrypt",
+      "published": "2026-12-03T10:12:22+00:00",
+      "summary": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
+      "title_es": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography"
+    },
+    {
+      "id": "a3b37a8fa10f",
+      "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+      "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+      "source": "coindesk",
+      "published": "2026-12-03T10:00:49+00:00",
+      "summary": "",
+      "title_es": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning"
+    },
+    {
+      "id": "7298ff49c137",
+      "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+      "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+      "source": "theblock",
+      "published": "2026-12-03T09:55:28+00:00",
+      "summary": "Analysts linked the wave of transfers to the ongoing discussions of a potential AI-quantum computing threat to crypto.",
+      "title_es": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns"
+    },
+    {
+      "id": "5b4b5f6f7f92",
+      "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+      "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
+      "source": "decrypt",
+      "published": "2026-12-03T09:20:35+00:00",
+      "summary": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.",
+      "title_es": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping"
+    },
+    {
+      "id": "9a6b2410469f",
+      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+      "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-03T09:13:18+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Anthropic, Google, Microsoft join US push for post-quantum cryptography\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programm",
+      "title_es": "Anthropic, Google, Microsoft join US push for post-quantum cryptography"
+    },
+    {
+      "id": "c37ba94075eb",
+      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+      "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+      "source": "coindesk",
+      "published": "2026-12-03T08:56:27+00:00",
+      "summary": "",
+      "title_es": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert"
+    },
+    {
+      "id": "37a2d57fb1fe",
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-03T08:21:03+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin breaks below $56K after NSA urges quantum security upgrade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitc",
+      "title_es": "Bitcoin breaks below $56K after NSA urges quantum security upgrade"
+    },
+    {
+      "id": "a19ecd007bff",
+      "title": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal",
+      "link": "https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/",
+      "source": "cryptonews",
+      "published": "2026-12-03T08:12:10+00:00",
+      "summary": "<p>American Bitcoin will receive up to $460 million from Hut 8 to exit four mining sites, keeping its ~28.1 EH/s fleet while ending its exclusivity deal.</p>\n<p>The post <a href=\"https://cryptonews.com/news/american-bitcoin-hut-8-460m-site-exit/\">American Bitcoin to receive up to $460M from Hut 8 in",
+      "title_es": "American Bitcoin to receive up to $460M from Hut 8 in site-exit deal"
+    },
+    {
+      "id": "cb0cf08b67b6",
+      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+      "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+      "source": "coindesk",
+      "published": "2026-12-03T07:28:07+00:00",
+      "summary": "",
+      "title_es": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test"
+    },
+    {
+      "id": "8fff0efa89b9",
+      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
+      "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+      "source": "theblock",
+      "published": "2026-12-03T06:54:20+00:00",
+      "summary": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.",
+      "title_es": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing"
+    },
+    {
+      "id": "9d86134d768b",
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+      "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+      "source": "coindesk",
+      "published": "2026-12-03T06:46:21+00:00",
+      "summary": "",
+      "title_es": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work"
+    },
+    {
       "id": "552e43ae5e35",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "cointelegraph",
-      "published": "2026-12-02T06:00:00+00:00",
+      "published": "2026-12-03T06:00:00+00:00",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today?",
       "title_es": "Here’s what happened in crypto today"
     },
     {
-      "id": "3fde749f6f3d",
-      "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-      "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-      "source": "coindesk",
-      "published": "2026-12-02T05:16:57+00:00",
-      "summary": "",
-      "title_es": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish"
+      "id": "57573ea4cdd8",
+      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+      "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-03T05:46:06+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ex-White House crypto adviser leaves door open to partial CLARITY revival\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8X6ZWC8GA8E88A2N5BYBEGF/hi-us-crypto-regulation-is-pushing-it",
+      "title_es": "Ex-White House crypto adviser leaves door open to partial CLARITY revival"
     },
     {
-      "id": "366496cd91dd",
-      "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+      "id": "b0e8ca9938bc",
+      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+      "source": "coindesk",
+      "published": "2026-12-03T05:45:09+00:00",
+      "summary": "",
+      "title_es": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk"
+    },
+    {
+      "id": "edbb47241779",
+      "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
       "source": "theblock",
-      "published": "2026-12-02T05:11:00+00:00",
-      "summary": "In today's newsletter, bitcoin ETFs see record $6.2 billion in monthly outflows; Fidelity confirms Hyperliquid Fund trust filing; and more.",
-      "title_es": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more"
+      "published": "2026-12-03T05:40:00+00:00",
+      "summary": "In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more.",
+      "title_es": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more"
+    },
+    {
+      "id": "6c6b61815d01",
+      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+      "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+      "source": "coindesk",
+      "published": "2026-12-03T05:14:43+00:00",
+      "summary": "",
+      "title_es": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan"
+    },
+    {
+      "id": "06479adf5c46",
+      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+      "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+      "source": "coindesk",
+      "published": "2026-12-03T04:32:15+00:00",
+      "summary": "",
+      "title_es": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress"
+    },
+    {
+      "id": "9d20c4eedbe9",
+      "title": "Cash is getting tight again and the Dollar Index is rallying",
+      "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+      "source": "coindesk",
+      "published": "2026-12-03T03:30:30+00:00",
+      "summary": "",
+      "title_es": "Cash is getting tight again and the Dollar Index is rallying"
+    },
+    {
+      "id": "a93e9ac8d453",
+      "title": "California becomes 14th state to sue Kalshi over sports contracts",
+      "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-03T01:41:54+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"California becomes 14th state to sue Kalshi over sports contracts\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg\" /></p><p>California i",
+      "title_es": "California becomes 14th state to sue Kalshi over sports contracts"
+    },
+    {
+      "id": "a082f5d95e49",
+      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T23:19:29+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"ApeCoin drops 18% after exploiter turns 1 APE into $9.9M\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WGK9ZTC311ETKGTX3HQW70/bayc.jpg\" /></p><p>Yuga Labs CEO Michael Figge said th",
+      "title_es": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M"
+    },
+    {
+      "id": "ce59ee92b3b4",
+      "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”",
+      "link": "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T23:00:15+00:00",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=o6mCf3RduhE\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/o6mCf3RduhE/hqdefault.jpg\" /><span>&#965",
+      "title_es": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”"
+    },
+    {
+      "id": "75de6827259e",
+      "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
+      "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+      "source": "decrypt",
+      "published": "2026-12-02T22:46:05+00:00",
+      "summary": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
+      "title_es": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50"
+    },
+    {
+      "id": "160df9f1fff9",
+      "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+      "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+      "source": "decrypt",
+      "published": "2026-12-02T22:16:02+00:00",
+      "summary": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.",
+      "title_es": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries"
+    },
+    {
+      "id": "e0c03d21d41c",
+      "title": "House bill would ban president, Congress, justices from prediction markets, $50,000 fines",
+      "link": "https://cryptonews.com/news/protect-our-democracy-act-prediction-markets/",
+      "source": "cryptonews",
+      "published": "2026-12-02T22:12:28+00:00",
+      "summary": "<p>Representatives Jason Crow and Mike Levin announced a bill banning the president, Congress and Supreme Court justices from prediction market trading, with fines up to $50,000 per bet.</p>\n<p>The post <a href=\"https://cryptonews.com/news/protect-our-democracy-act-prediction-markets/\">House bill wo",
+      "title_es": "House bill would ban president, Congress, justices from prediction markets, $50,000 fines"
+    },
+    {
+      "id": "71692bebd430",
+      "title": "Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin",
+      "link": "https://bitcoinmagazine.com/videos/redstones-marcin-kazmierczak-wall-st-moving-on-chain-starts-with-bitcoin",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T22:09:30+00:00",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=FuAZdGEIjUA\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/FuAZdGEIjUA/hqdefault.jpg\" /><span>&#965",
+      "title_es": "Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin"
+    },
+    {
+      "id": "06754b18c953",
+      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+      "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T22:04:48+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.",
+      "title_es": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares"
+    },
+    {
+      "id": "734bc0f7e5fa",
+      "title": "FBI Warns Fake European Investors Are Draining Startups’ Crypto",
+      "link": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T21:50:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/FBI-Warns-Fake-European-Investors-Are-Draining-Startups-Crypto.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.",
+      "title_es": "FBI Warns Fake European Investors Are Draining Startups’ Crypto"
+    },
+    {
+      "id": "41f213fee009",
+      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+      "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T21:46:10+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"NSA urges immediate shift to quantum-resistant security after AI breakthroughs\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WA9XQSG19QZDF2YMWXRE3N/hi-the-quantum-gap-why-bitcoin-a",
+      "title_es": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
+    },
+    {
+      "id": "e5a26158227e",
+      "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
+      "source": "theblock",
+      "published": "2026-12-02T21:42:20+00:00",
+      "summary": "Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections.",
+      "title_es": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy"
+    },
+    {
+      "id": "4826edaec9f9",
+      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+      "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T21:33:40+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Brazil probes former economy minister over alleged crypto Ponzi scheme: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W189KV8Z6QKGD15QGXGM1M/hi-the-most-famous-financial-pyr",
+      "title_es": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report"
+    },
+    {
+      "id": "18db30a70694",
+      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+      "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+      "source": "decrypt",
+      "published": "2026-12-02T21:16:04+00:00",
+      "summary": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.",
+      "title_es": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say"
+    },
+    {
+      "id": "3c0d97affa9b",
+      "title": "Perplexity AI Predicts a Monster Dogecoin Rally to $0.85: Could This Happen?",
+      "link": "https://cryptonews.com/news/perplexity-ai-predicts-monster-dogecoin-rally-0-85/",
+      "source": "cryptonews",
+      "published": "2026-12-02T20:59:15+00:00",
+      "summary": "<p>Perplexity AI outlines a hypothetical, unlikely catalyst that could lift Dogecoin to a final target of $0.85 and a new all-time high by the end of 2027.</p>\n<p>The post <a href=\"https://cryptonews.com/news/perplexity-ai-predicts-monster-dogecoin-rally-0-85/\">Perplexity AI Predicts a Monster Dogec",
+      "title_es": "Perplexity AI Predicts a Monster Dogecoin Rally to $0.85: Could This Happen?"
+    },
+    {
+      "id": "8da6761e100b",
+      "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+      "source": "theblock",
+      "published": "2026-12-02T20:58:16+00:00",
+      "summary": "The lawsuit points back to two 2022 propositions that would have legalized sports betting in California, both of which were voted down.",
+      "title_es": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’"
+    },
+    {
+      "id": "4d6247b36090",
+      "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+      "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+      "source": "decrypt",
+      "published": "2026-12-02T20:36:04+00:00",
+      "summary": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation.",
+      "title_es": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI"
+    },
+    {
+      "id": "b5140dc6c2e2",
+      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+      "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T20:18:37+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Why Coinbase took its stablecoin rewards case to the Fed\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VEPWQSVTX3SBTKGWZN8Y63/bank-building-hall-entrance-door-fed-1.jpg\" /></p><p>C",
+      "title_es": "Why Coinbase took its stablecoin rewards case to the Fed"
+    },
+    {
+      "id": "2520e74ab42c",
+      "title": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets",
+      "link": "https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T20:05:45+00:00",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=CMceHDr57lo\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/CMceHDr57lo/hqdefault.jpg\" /><span>&#965",
+      "title_es": "BitGo’s Ben Choy: Gulf Money “Very Serious” About Leading Bitcoin & Digital Assets"
+    },
+    {
+      "id": "12fc6688a7d8",
+      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+      "source": "theblock",
+      "published": "2026-12-02T19:55:30+00:00",
+      "summary": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.",
+      "title_es": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research"
+    },
+    {
+      "id": "a534b9c7ffea",
+      "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+      "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T19:54:42+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet expands into US as Bitcoin treasury firms face growing pressure\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W03WP8ZZ7T4N79CVDTM84R/hi-ipfs-explained-metaplanet.jpg\" />",
+      "title_es": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure"
+    },
+    {
+      "id": "da232ba3e772",
+      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+      "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+      "source": "coindesk",
+      "published": "2026-12-02T19:48:01+00:00",
+      "summary": "",
+      "title_es": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing"
+    },
+    {
+      "id": "8a512d00b5a6",
+      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+      "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+      "source": "coindesk",
+      "published": "2026-12-02T19:41:58+00:00",
+      "summary": "",
+      "title_es": "California calls out Kalshi as illegal gambling operation in latest state lawsuit"
+    },
+    {
+      "id": "b17d8d0e9dfd",
+      "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
+      "link": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
+      "source": "theblock",
+      "published": "2026-12-02T19:37:24+00:00",
+      "summary": "The price of bitcoin could fall toward $50,000 if demand stays weak, CryptoQuant said, pointing to $53,000 as the main level of support.",
+      "title_es": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak"
+    },
+    {
+      "id": "0b44a456b402",
+      "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+      "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+      "source": "decrypt",
+      "published": "2026-12-02T19:18:03+00:00",
+      "summary": "The Vermont senator wants to halt advanced AI development and permanently outlaw superintelligence, as some of the industry's biggest names acknowledge the risks of building machines smarter than humans.",
+      "title_es": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence"
+    },
+    {
+      "id": "8d010def50fe",
+      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+      "link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T19:13:27+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"South Korean parliament passes bill delaying crypto tax until 2029\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5WCFCMYFBV1HM5DA9T73R6P/hi-south-korea-virtual-currency-taxes-explai",
+      "title_es": "South Korean parliament passes bill delaying crypto tax until 2029"
+    },
+    {
+      "id": "d1f171d7a9f4",
+      "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
+      "source": "theblock",
+      "published": "2026-12-02T19:10:50+00:00",
+      "summary": "Telegram is growing its onchain ecosystem as TON shifts its focus toward Gram's utility.",
+      "title_es": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul"
+    },
+    {
+      "id": "73f3b141bded",
+      "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+      "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+      "source": "decrypt",
+      "published": "2026-12-02T18:36:03+00:00",
+      "summary": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers short-staffed.",
+      "title_es": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules"
+    },
+    {
+      "id": "8aa13b980fec",
+      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
+      "source": "theblock",
+      "published": "2026-12-02T18:00:00+00:00",
+      "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions.",
+      "title_es": "B2C2 wins BitLicense for New York OTC crypto trading"
+    },
+    {
+      "id": "e733286d735c",
+      "title": "Frozen USD1 from Binance hack returned to exchange",
+      "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T17:41:57+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Frozen USD1 from Binance hack returned to exchange\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ90NM5VMVPP2RS3Z5411X/paper-airplane-generic-tokens.png\" /></p><p>Etherscan data s",
+      "title_es": "Frozen USD1 from Binance hack returned to exchange"
+    },
+    {
+      "id": "a30cf65ed531",
+      "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+      "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+      "source": "decrypt",
+      "published": "2026-12-02T17:36:03+00:00",
+      "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
+      "title_es": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust"
+    },
+    {
+      "id": "f6d735a7de4d",
+      "title": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography",
+      "link": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T17:33:54+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/White-House-and-NSA-Say-AI-Isnt-an-Immediate-Threat-to-Cryptography.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmaga",
+      "title_es": "White House and NSA Say AI Isn’t an Immediate Threat to Cryptography"
+    },
+    {
+      "id": "b6c6c7bf90ce",
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T17:10:07+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-clas",
+      "title_es": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks"
+    },
+    {
+      "id": "fc6913a44313",
+      "title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
+      "link": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
+      "source": "theblock",
+      "published": "2026-12-02T17:10:01+00:00",
+      "summary": "GoMining paid $7M for the 17 MW Caprock Bitcoin mining site in Reeves County, Texas. It's the firm's first wholly owned U.S. facility.",
+      "title_es": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million"
+    },
+    {
+      "id": "ab5621a8f7bf",
+      "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+      "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+      "source": "decrypt",
+      "published": "2026-12-02T17:06:03+00:00",
+      "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
+      "title_es": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms"
+    },
+    {
+      "id": "dc943e6b3a74",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "source": "coindesk",
+      "published": "2026-12-02T16:54:36+00:00",
+      "summary": "",
+      "title_es": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open"
+    },
+    {
+      "id": "5d41f7e2f7ac",
+      "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+      "source": "theblock",
+      "published": "2026-12-02T16:50:18+00:00",
+      "summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.",
+      "title_es": "Alpaca wins FINRA approval to custody and clear tokenized stocks"
+    },
+    {
+      "id": "c14072df99d6",
+      "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
+      "link": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
+      "source": "decrypt",
+      "published": "2026-12-02T16:41:10+00:00",
+      "summary": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer.",
+      "title_es": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines"
+    },
+    {
+      "id": "39b3ab6f7e86",
+      "title": "Mark Zuckerberg’s Meta AI Predicts a Monster Cardano ADA Rally: Could It Hit $2.20?",
+      "link": "https://cryptonews.com/news/meta-ai-predicts-cardano-ada-bull-run-2-20/",
+      "source": "cryptonews",
+      "published": "2026-12-02T16:10:48+00:00",
+      "summary": "<p>Meta's Llama sketches a hypothetical bull run starting in January 2028 that could lift Cardano from $0.1471 to a peak near $2.20 by June 2028.</p>\n<p>The post <a href=\"https://cryptonews.com/news/meta-ai-predicts-cardano-ada-bull-run-2-20/\">Mark Zuckerberg&#8217;s Meta AI Predicts a Monster Carda",
+      "title_es": "Mark Zuckerberg’s Meta AI Predicts a Monster Cardano ADA Rally: Could It Hit $2.20?"
+    },
+    {
+      "id": "e7a28e69f6a5",
+      "title": "South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday",
+      "link": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T16:10:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Korea-Starts-Tracking-Bitcoin-Sent-to-Personal-Wallets-Thursday.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinma",
+      "title_es": "South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday"
+    },
+    {
+      "id": "a0bc7162185d",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "source": "coindesk",
+      "published": "2026-12-02T16:00:00+00:00",
+      "summary": "",
+      "title_es": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%"
+    },
+    {
+      "id": "c32c3eb32657",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "source": "coindesk",
+      "published": "2026-12-02T15:52:58+00:00",
+      "summary": "",
+      "title_es": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA"
+    },
+    {
+      "id": "8baa69b6c78b",
+      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+      "source": "coindesk",
+      "published": "2026-12-02T15:36:49+00:00",
+      "summary": "",
+      "title_es": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street"
+    },
+    {
+      "id": "e92d69f7d39e",
+      "title": "Digital Real Estate Launches Extended Appendix As Online Library",
+      "link": "https://bitcoinmagazine.com/bitcoin-books/digital-real-estate-launches-extended-appendix-as-online-library",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T15:25:47+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Digital-Real-Estate-PR.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/bitcoin-books/digital-real-estate-la",
+      "title_es": "Digital Real Estate Launches Extended Appendix As Online Library"
+    },
+    {
+      "id": "20f35c238a54",
+      "title": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months",
+      "link": "https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036",
+      "source": "theblock",
+      "published": "2026-12-02T15:21:15+00:00",
+      "summary": "Tom Lee, cofounder of Fundstrat and chairman of Bitmine, now holds roughly $10.3 million worth of BMNR common stock.",
+      "title_es": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months"
+    },
+    {
+      "id": "2977f74930e7",
+      "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases",
+      "link": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T15:15:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/CoinShares-Sees-Bitcoin-Stuck-Between-60000-and-90000-Until-Inflation-Eases.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bit",
+      "title_es": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases"
+    },
+    {
+      "id": "0ede94f1a9cf",
+      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T15:00:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TT04NRQW5ZT4N0NKF93CJB/thorchain-auction.png\" /></p><p>Node",
+      "title_es": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack"
+    },
+    {
+      "id": "29ffebf4142b",
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+      "source": "theblock",
+      "published": "2026-12-02T14:55:14+00:00",
+      "summary": "The FBI warned that fake European venture capitalists are stealing cryptocurrency from U.S. startups through purported investment deals.",
+      "title_es": "FBI warns fake European VCs are targeting US startups in crypto theft scheme"
+    },
+    {
+      "id": "7dba95214e3f",
+      "title": "NFTs and Gaming Explained",
+      "link": "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
+      "source": "theblock",
+      "published": "2026-12-02T14:43:45+00:00",
+      "summary": "NFTs and Gaming 101 explains what NFTs are and how they work, from non-fungibility and token standards like ERC-721 and ERC-1155 to marketplaces, metadata, royalties, soulbound tokens, and how NFTs power in-game items and Web3 game economies.",
+      "title_es": "NFTs and Gaming Explained"
+    },
+    {
+      "id": "7120c3c604b5",
+      "title": "StoneX raises Hut 8 price target to $183 on $7.2 billion AI data center lease",
+      "link": "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025",
+      "source": "theblock",
+      "published": "2026-12-02T14:42:53+00:00",
+      "summary": "StoneX raised Hut 8's target to $183, citing a $7.2 billion AI deal and a favorable American Bitcoin transaction.",
+      "title_es": "StoneX raises Hut 8 price target to $183 on $7.2 billion AI data center lease"
+    },
+    {
+      "id": "eda9a859a459",
+      "title": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
+      "link": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T14:14:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Congress-Sends-Trump-a-Bill-Making-Bitcoin-Miners-and-Data-Centers-Pay-Their-Grid-Costs.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=",
+      "title_es": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs"
+    },
+    {
+      "id": "0adb148de3dd",
+      "title": "Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading",
+      "link": "https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-02T14:01:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/11/Malaysias-First-Spot-Bitcoin-ETF-Lists-Wednesday-With-Shariah-Certification-and-a-BitGo-Vault.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a",
+      "title_es": "Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading"
+    },
+    {
+      "id": "feae7dc4eec8",
+      "title": "Why crypto companies are rushing to get national bank status",
+      "link": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "source": "coindesk",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "",
+      "title_es": "Why crypto companies are rushing to get national bank status"
+    },
+    {
+      "id": "1815368c7068",
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "link": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "source": "coindesk",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "",
+      "title_es": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs"
+    },
+    {
+      "id": "cb113d7de3c3",
+      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+      "source": "coindesk",
+      "published": "2026-12-02T13:45:23+00:00",
+      "summary": "",
+      "title_es": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet"
+    },
+    {
+      "id": "dc1c66a0f656",
+      "title": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles",
+      "link": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
+      "source": "theblock",
+      "published": "2026-12-02T13:43:27+00:00",
+      "summary": "CoinShares expects bitcoin to stay broadly within the $60,000 to $90,000 range in 2027 until inflation falls.",
+      "title_es": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles"
+    },
+    {
+      "id": "3f8fcd1acbcc",
+      "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+      "link": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+      "source": "decrypt",
+      "published": "2026-12-02T13:33:23+00:00",
+      "summary": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.",
+      "title_es": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day"
+    },
+    {
+      "id": "38abb64968b4",
+      "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+      "link": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T13:30:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets.png\" /></p>",
+      "title_es": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung"
+    },
+    {
+      "id": "4780f1543391",
+      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+      "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+      "source": "coindesk",
+      "published": "2026-12-02T13:09:40+00:00",
+      "summary": "",
+      "title_es": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise"
+    },
+    {
+      "id": "034942718393",
+      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
+      "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T12:38:26+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"At least a fifth of French adults have dabbled in crypto assets, AMF finds\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V8QN9SVF1QSHF66E6KZ014/france-crypto-blockchain.jpg\" /></p>",
+      "title_es": "At least a fifth of French adults have dabbled in crypto assets, AMF finds"
+    },
+    {
+      "id": "9e4cbbcc878c",
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+      "source": "coindesk",
+      "published": "2026-12-02T12:33:53+00:00",
+      "summary": "",
+      "title_es": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize"
+    },
+    {
+      "id": "85bd12a894e2",
+      "title": "Dutch cop jailed for stealing crypto using police records",
+      "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T12:13:07+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Dutch cop jailed for stealing crypto using police records\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V9T6YZMP247QF504SAMC10/laundry-washing-crypto-aml-cops-regulation-crime.jpg\"",
+      "title_es": "Dutch cop jailed for stealing crypto using police records"
+    },
+    {
+      "id": "2cfccad28118",
+      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+      "source": "coindesk",
+      "published": "2026-12-02T12:09:21+00:00",
+      "summary": "",
+      "title_es": "Russia's top stock exchange logs only 50 crypto trades on first day"
+    },
+    {
+      "id": "080e8c44a4f7",
+      "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
+      "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+      "source": "decrypt",
+      "published": "2026-12-02T11:56:48+00:00",
+      "summary": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said.",
+      "title_es": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams"
+    },
+    {
+      "id": "dc7c97557146",
+      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+      "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "source": "coindesk",
+      "published": "2026-12-02T11:45:51+00:00",
+      "summary": "",
+      "title_es": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades"
+    },
+    {
+      "id": "04ee9406e646",
+      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+      "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "source": "coindesk",
+      "published": "2026-12-02T11:22:38+00:00",
+      "summary": "",
+      "title_es": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs"
+    },
+    {
+      "id": "29abcaa06714",
+      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+      "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T11:05:55+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V37YN9PM76S641XK17PM3E/hi-what-is-segwit-explained2-960x640",
+      "title_es": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data"
+    },
+    {
+      "id": "01ea143800a4",
+      "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
+      "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+      "source": "decrypt",
+      "published": "2026-12-02T10:53:15+00:00",
+      "summary": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter.",
+      "title_es": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress"
+    },
+    {
+      "id": "a3c298a7d8af",
+      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+      "source": "theblock",
+      "published": "2026-12-02T10:37:26+00:00",
+      "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins.",
+      "title_es": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures"
+    },
+    {
+      "id": "480a7b61cf94",
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T10:32:23+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump-backed World Liberty faces OCC review over USD1 depeg\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg\" /></p><p>T",
+      "title_es": "Trump-backed World Liberty faces OCC review over USD1 depeg"
+    },
+    {
+      "id": "5804165c4ebc",
+      "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+      "source": "theblock",
+      "published": "2026-12-02T10:21:18+00:00",
+      "summary": "The partial restraining order applies only prospectively and leaves the broader dispute over state regulation of the platform unresolved.",
+      "title_es": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older"
+    },
+    {
+      "id": "e8a1006bd5c6",
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T09:51:47+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-qu",
+      "title_es": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs"
+    },
+    {
+      "id": "020461dcb481",
+      "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
+      "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+      "source": "theblock",
+      "published": "2026-12-02T08:51:11+00:00",
+      "summary": "Aron previously criticized Robinhood for listing a tokenized version of AMC's shares and demanded that trading stop.",
+      "title_es": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks"
+    },
+    {
+      "id": "a20c2f123caa",
+      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets",
+      "link": "https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/",
+      "source": "cryptonews",
+      "published": "2026-12-02T08:46:36+00:00",
+      "summary": "<p>The OCC cut its 2027 assessment rates by 25% and will bill stablecoin reserve assets at a 35% discount from the September 30, 2027 collection.</p>\n<p>The post <a href=\"https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/\">OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin",
+      "title_es": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets"
+    },
+    {
+      "id": "8bf72360acc9",
+      "title": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable",
+      "link": "https://cryptonews.com/news/cftc-24-7-trading-roundtable-participants/",
+      "source": "cryptonews",
+      "published": "2026-12-02T08:44:15+00:00",
+      "summary": "<p>The CFTC named Coinbase, Circle Internet Group, Kalshi, Backpack and Goldman Sachs for its Dec. 15 roundtable on moving derivatives markets to 24/7 trading.</p>\n<p>The post <a href=\"https://cryptonews.com/news/cftc-24-7-trading-roundtable-participants/\">CFTC names Coinbase, Goldman, CME and crypt",
+      "title_es": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable"
+    },
+    {
+      "id": "6e864c2eaeef",
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-02T08:32:09+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin ETF outflow streak nears record as holders face 25% losses\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchang",
+      "title_es": "Bitcoin ETF outflow streak nears record as holders face 25% losses"
+    },
+    {
+      "id": "7e37b5fea88f",
+      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+      "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+      "source": "coindesk",
+      "published": "2026-12-02T08:14:35+00:00",
+      "summary": "",
+      "title_es": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop"
+    },
+    {
+      "id": "240b6859b4d5",
+      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+      "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+      "source": "coindesk",
+      "published": "2026-12-02T07:13:47+00:00",
+      "summary": "",
+      "title_es": "Kalshi to stop taking sports bets from New Yorkers under 21"
     },
     {
       "id": "c083f1e2784d",
@@ -45,33 +891,6 @@
       "published": "2026-12-02T04:57:34+00:00",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"New York judge bars Kalshi from offering sports contracts to under-21s\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg\" /></p><p>The temporary order",
       "title_es": "New York judge bars Kalshi from offering sports contracts to under-21s"
-    },
-    {
-      "id": "5d9d2ea9a064",
-      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-      "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-      "source": "coindesk",
-      "published": "2026-12-02T04:49:30+00:00",
-      "summary": "",
-      "title_es": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound"
-    },
-    {
-      "id": "ce63d61b5d7b",
-      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-      "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-      "source": "coindesk",
-      "published": "2026-12-02T04:39:13+00:00",
-      "summary": "",
-      "title_es": "Ripple and XRP Ledger validators pause lending launch after last-minute checks"
-    },
-    {
-      "id": "2b6ef0ee145d",
-      "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
-      "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
-      "source": "theblock",
-      "published": "2026-12-02T02:19:17+00:00",
-      "summary": "Paolo Ardoino says the roughly $3 billion Tether has invested is now worth over $20 billion, with AI a priority next year.",
-      "title_es": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next"
     },
     {
       "id": "93fb0439095e",
@@ -99,33 +918,6 @@
       "published": "2026-12-01T22:36:03+00:00",
       "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
       "title_es": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans"
-    },
-    {
-      "id": "d48e1d0066bd",
-      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T22:25:41+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-resha",
-      "title_es": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date"
-    },
-    {
-      "id": "22d13ef5bded",
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-      "source": "coindesk",
-      "published": "2026-12-01T22:21:42+00:00",
-      "summary": "",
-      "title_es": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation"
-    },
-    {
-      "id": "44be6da0b329",
-      "title": "Binance admits delay in firing executive over suspicious transfers",
-      "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T22:13:01+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance admits delay in firing executive over suspicious transfers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-s",
-      "title_es": "Binance admits delay in firing executive over suspicious transfers"
     },
     {
       "id": "1e0184c705ee",
@@ -164,24 +956,6 @@
       "title_es": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT"
     },
     {
-      "id": "0618623ad80b",
-      "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-      "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-      "source": "theblock",
-      "published": "2026-12-01T20:32:43+00:00",
-      "summary": "The Senate Banking Committee voted to send President Donald Trump's commissioner picks at the SEC to a full Senate vote.",
-      "title_es": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote"
-    },
-    {
-      "id": "687b5c1444a4",
-      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-      "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T20:23:20+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2TJB7047S01XKJY4FWVJGEK/judge-hammer-regulation-cftc-2.jpg\" ",
-      "title_es": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?"
-    },
-    {
       "id": "dd346dc58fe1",
       "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
       "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
@@ -189,15 +963,6 @@
       "published": "2026-12-01T20:16:02+00:00",
       "summary": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
       "title_es": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking"
-    },
-    {
-      "id": "03f85ecf67ae",
-      "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-      "source": "theblock",
-      "published": "2026-12-01T19:38:00+00:00",
-      "summary": "Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.",
-      "title_es": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses"
     },
     {
       "id": "07e91338d4ba",
@@ -209,24 +974,6 @@
       "title_es": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft"
     },
     {
-      "id": "1fb042aa731b",
-      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-      "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T19:26:48+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Cypherpunk brings Zcash mining home with $8M data center deal\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg\" /></p>",
-      "title_es": "Cypherpunk brings Zcash mining home with $8M data center deal"
-    },
-    {
-      "id": "2c516a38977c",
-      "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-      "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-      "source": "theblock",
-      "published": "2026-12-01T18:50:01+00:00",
-      "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto.",
-      "title_es": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack"
-    },
-    {
       "id": "b59f35929c78",
       "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
       "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
@@ -234,24 +981,6 @@
       "published": "2026-12-01T18:06:51+00:00",
       "summary": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents.",
       "title_es": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models"
-    },
-    {
-      "id": "8a649508aab4",
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T17:19:37+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Nvidia CEO faces closed-door congressional panel over China security concerns\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png\" /></p><p",
-      "title_es": "Nvidia CEO faces closed-door congressional panel over China security concerns"
-    },
-    {
-      "id": "bc66e5a512fc",
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T17:09:16+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x",
-      "title_es": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high"
     },
     {
       "id": "e9e7442640db",
@@ -263,42 +992,6 @@
       "title_es": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life"
     },
     {
-      "id": "e2d8b4d8262f",
-      "title": "52 Week Lows; Last Bidder Standing",
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
-      "source": "theblock",
-      "published": "2026-12-01T16:54:44+00:00",
-      "summary": "52-Week Lows Crypto’s total market capitalization has hit a 52-week low, now at $2.19 trillion, down from $3.18 trillion a year ago, representing a 31% drawdown. Bitcoin, the largest asset in the class, now accounts for $1.2 trillion. This sell-off comes after crypto briefly recovered over the summe",
-      "title_es": "52 Week Lows; Last Bidder Standing"
-    },
-    {
-      "id": "65c7b09b4b13",
-      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-      "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-      "source": "coindesk",
-      "published": "2026-12-01T16:50:53+00:00",
-      "summary": "",
-      "title_es": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool"
-    },
-    {
-      "id": "3f9fe20a2811",
-      "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
-      "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
-      "source": "theblock",
-      "published": "2026-12-01T16:45:47+00:00",
-      "summary": "World Liberty said it has no plans to use WLFI as collateral in the future and it intends to pay its remaining $7.43 million USD1 debt.",
-      "title_es": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%"
-    },
-    {
-      "id": "90daf8e3f74b",
-      "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
-      "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-      "source": "theblock",
-      "published": "2026-12-01T16:29:19+00:00",
-      "summary": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming.",
-      "title_es": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans"
-    },
-    {
       "id": "39887617006c",
       "title": "Inside The Community Racing to Port GTA 6 to PC",
       "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
@@ -306,87 +999,6 @@
       "published": "2026-12-01T16:23:36+00:00",
       "summary": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.",
       "title_es": "Inside The Community Racing to Port GTA 6 to PC"
-    },
-    {
-      "id": "3a35f3b20888",
-      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-      "source": "coindesk",
-      "published": "2026-12-01T16:17:59+00:00",
-      "summary": "",
-      "title_es": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report"
-    },
-    {
-      "id": "00cfa7f7d7e5",
-      "title": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027",
-      "link": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
-      "source": "theblock",
-      "published": "2026-12-01T16:13:41+00:00",
-      "summary": "Democratic Reps. Steven Horsford and Josh Gottheimer voiced their optimism that lawmakers could revisit some version of the Clarity Act.",
-      "title_es": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027"
-    },
-    {
-      "id": "065f4f6ccc88",
-      "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
-      "link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
-      "source": "theblock",
-      "published": "2026-12-01T15:44:02+00:00",
-      "summary": "Uphold completed its acquisition of DLT Finance, gaining nine MiFID licenses and MiCA authorization to offer tokenized securities in Europe.",
-      "title_es": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe"
-    },
-    {
-      "id": "b0f7bc5283dc",
-      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-      "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-      "source": "coindesk",
-      "published": "2026-12-01T15:38:03+00:00",
-      "summary": "",
-      "title_es": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting"
-    },
-    {
-      "id": "5703481fd087",
-      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-      "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-      "source": "coindesk",
-      "published": "2026-12-01T15:06:18+00:00",
-      "summary": "",
-      "title_es": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead"
-    },
-    {
-      "id": "161e558fd965",
-      "title": "Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%",
-      "link": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
-      "source": "theblock",
-      "published": "2026-12-01T14:46:57+00:00",
-      "summary": "Hut 8 signed a $7.2 billion AI data center lease agreement with an unnamed frontier lab tenant for 18 years.",
-      "title_es": "Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%"
-    },
-    {
-      "id": "1b94bc24286e",
-      "title": "MoonPay’s DFlow launches API to expand tokenized stock trading on Solana",
-      "link": "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231",
-      "source": "theblock",
-      "published": "2026-12-01T14:46:30+00:00",
-      "summary": "MoonPay's DFlow said its equities API is coming soon to six Solana apps to provide more liquidity for trading tokenized stocks.",
-      "title_es": "MoonPay’s DFlow launches API to expand tokenized stock trading on Solana"
-    },
-    {
-      "id": "6ceae7b4bf8f",
-      "title": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
-      "link": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
-      "source": "theblock",
-      "published": "2026-12-01T14:19:30+00:00",
-      "summary": "American Bitcoin shares rose in pre-market trading after the company agreed to monetize mining site interests with Hut 8 for up to $460M.",
-      "title_es": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million"
-    },
-    {
-      "id": "da016ab0103b",
-      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-      "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-      "source": "coindesk",
-      "published": "2026-12-01T14:05:47+00:00",
-      "summary": "",
-      "title_es": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme"
     },
     {
       "id": "5ea481171b94",
@@ -398,33 +1010,6 @@
       "title_es": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade"
     },
     {
-      "id": "d98b0acde4b7",
-      "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
-      "link": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
-      "source": "theblock",
-      "published": "2026-12-01T14:00:00+00:00",
-      "summary": "The research builds on StarkWare's earlier transaction format used for the first-ever quantum-safe bitcoin transaction on mainnet.",
-      "title_es": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research"
-    },
-    {
-      "id": "a8c19e557670",
-      "title": "ECB digital euro initiative draws interest from 130 institutions",
-      "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T13:53:35+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"ECB digital euro initiative draws interest from 130 institutions\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RX59XNMEVDFTDNN86610AJ/regulations-eu-europe-stablecoin.jpg\" /></p><p",
-      "title_es": "ECB digital euro initiative draws interest from 130 institutions"
-    },
-    {
-      "id": "e2d2ac25f0aa",
-      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-      "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T13:30:00+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6QG003R8ZCE5QP9PXM52EXH/cryptography.jpg\" /></p><p>In 2010, Bitcoin’s creator o",
-      "title_es": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan"
-    },
-    {
       "id": "9fe1b1099c1b",
       "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
       "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
@@ -434,159 +1019,6 @@
       "title_es": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe"
     },
     {
-      "id": "854fa24b2687",
-      "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
-      "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
-      "source": "decrypt",
-      "published": "2026-12-01T13:14:14+00:00",
-      "summary": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.",
-      "title_es": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware"
-    },
-    {
-      "id": "a27916693ba4",
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
-      "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T13:05:43+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Judge backs six-week deadline to return crypto from Binance hack\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RQZN0JFPSDZZKYSQQMDZ5Y/hi-what-is-a-binance-standard-an-overview-1.jp",
-      "title_es": "Judge backs six-week deadline to return crypto from Binance hack"
-    },
-    {
-      "id": "09694f054e50",
-      "title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
-      "link": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
-      "source": "theblock",
-      "published": "2026-12-01T13:05:02+00:00",
-      "summary": "Symbiotic has launched Merkle Adapter, a system that allows asset managers to run multi-market investment strategies inside a single vault.",
-      "title_es": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies"
-    },
-    {
-      "id": "f20519c78a5b",
-      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-      "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-      "source": "coindesk",
-      "published": "2026-12-01T13:00:00+00:00",
-      "summary": "",
-      "title_es": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe"
-    },
-    {
-      "id": "62a828a62145",
-      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-      "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-      "source": "coindesk",
-      "published": "2026-12-01T12:55:42+00:00",
-      "summary": "",
-      "title_es": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes"
-    },
-    {
-      "id": "563f01299cf4",
-      "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
-      "link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-      "source": "coindesk",
-      "published": "2026-12-01T12:51:11+00:00",
-      "summary": "",
-      "title_es": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble"
-    },
-    {
-      "id": "f8348f43464f",
-      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-      "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T12:47:02+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RPS2HQVFFQGMKQ7DDKGY7C/russia-bitcoin-1.jpg\" /></p><p>Russia’s ",
-      "title_es": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support"
-    },
-    {
-      "id": "3d71ca7a49e7",
-      "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
-      "source": "theblock",
-      "published": "2026-12-01T12:34:03+00:00",
-      "summary": "Anthropic released four cryptography papers, but said the results had no practical consequences for today's security systems.",
-      "title_es": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today"
-    },
-    {
-      "id": "6747a5545708",
-      "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
-      "link": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
-      "source": "theblock",
-      "published": "2026-12-01T12:33:31+00:00",
-      "summary": "Bitcoin held near $61,000 on Tuesday following its steepest monthly drop since June 2022 and a record $6.2 billion in ETF outflows.",
-      "title_es": "Bitcoin flirts with $60,000 after worst month since June 2022"
-    },
-    {
-      "id": "7d3884fe8175",
-      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-      "link": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-      "source": "coindesk",
-      "published": "2026-12-01T12:29:12+00:00",
-      "summary": "",
-      "title_es": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks"
-    },
-    {
-      "id": "2fe2774eb1a0",
-      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-      "source": "coindesk",
-      "published": "2026-12-01T12:22:36+00:00",
-      "summary": "",
-      "title_es": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed"
-    },
-    {
-      "id": "694b3b5eeefd",
-      "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-      "link": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-      "source": "coindesk",
-      "published": "2026-12-01T12:11:49+00:00",
-      "summary": "",
-      "title_es": "OpenAI struggles to close $20 billion round after cutting valuation"
-    },
-    {
-      "id": "85831a53d354",
-      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-      "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T11:51:15+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Blockstream researcher expects quantum-safe Bitcoin proposal in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RH1MJFYQHTHE7JE2GT9V5T/hi-opvault-explained-how-it-could-enhance-",
-      "title_es": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027"
-    },
-    {
-      "id": "b241bfcec1c1",
-      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-      "link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-      "source": "decrypt",
-      "published": "2026-12-01T11:50:50+00:00",
-      "summary": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.",
-      "title_es": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K"
-    },
-    {
-      "id": "f45efa3dd3ae",
-      "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-      "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-      "source": "coindesk",
-      "published": "2026-12-01T11:43:15+00:00",
-      "summary": "",
-      "title_es": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day"
-    },
-    {
-      "id": "9ad7e7b12280",
-      "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
-      "link": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
-      "source": "coindesk",
-      "published": "2026-12-01T10:46:47+00:00",
-      "summary": "",
-      "title_es": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months"
-    },
-    {
-      "id": "379993a0b227",
-      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T10:40:06+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin price rebounds to $61K after worst monthly loss since June 2022\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-m",
-      "title_es": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022"
-    },
-    {
       "id": "f74f4d19a541",
       "title": "Elon Musk’s Grok AI Predicts a Wild 5x Bull Case for SHIB: Could This Happen?",
       "link": "https://cryptonews.com/news/grok-ai-predicts-shib-price-2027-bull-case/",
@@ -594,294 +1026,6 @@
       "published": "2026-12-01T10:33:03+00:00",
       "summary": "<p>Grok lays out bear, base and bull scenarios for Shiba Inu through December 31, 2027, with a single final number of $0.0000050.</p>\n<p>The post <a href=\"https://cryptonews.com/news/grok-ai-predicts-shib-price-2027-bull-case/\">Elon Musk&#8217;s Grok AI Predicts a Wild 5x Bull Case for SHIB: Could T",
       "title_es": "Elon Musk’s Grok AI Predicts a Wild 5x Bull Case for SHIB: Could This Happen?"
-    },
-    {
-      "id": "32d2b1faedcb",
-      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-      "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
-      "source": "decrypt",
-      "published": "2026-12-01T10:28:51+00:00",
-      "summary": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.",
-      "title_es": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining"
-    },
-    {
-      "id": "aa42280b0874",
-      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-      "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
-      "source": "coindesk",
-      "published": "2026-12-01T09:56:03+00:00",
-      "summary": "",
-      "title_es": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider"
-    },
-    {
-      "id": "e9a27efb9206",
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T09:49:59+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"French bank’s $133M hack tops November crypto-linked thefts: PeckShield\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RDHY9PBFVHEQX53A0F3SBP/robber-thief-hacker-dollar-2021.jpg\" />",
-      "title_es": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield"
-    },
-    {
-      "id": "f9e693638292",
-      "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
-      "link": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
-      "source": "theblock",
-      "published": "2026-12-01T09:04:11+00:00",
-      "summary": "Brent Kovar, who sold investors on an AI supercomputer that never mined profit, will serve 12 years for a $24 million fraud.",
-      "title_es": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud"
-    },
-    {
-      "id": "4848bcb86425",
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T08:49:40+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin ETFs post worst month on record with $6.2B in outflows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R7Y5ZD9RP8333SM9FACCPR/11111111-1.png\" /></p><p>Record November outflow",
-      "title_es": "Bitcoin ETFs post worst month on record with $6.2B in outflows"
-    },
-    {
-      "id": "135863e610ba",
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T08:25:07+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump Media borrows $450M against Bitcoin to repay convertible debt\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R8K4XP1F4FFW955Z91MH4F/trump-in-washington.jpg\" /></p><p>Trump Med",
-      "title_es": "Trump Media borrows $450M against Bitcoin to repay convertible debt"
-    },
-    {
-      "id": "e81a21b1ce20",
-      "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
-      "link": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
-      "source": "theblock",
-      "published": "2026-12-01T06:53:44+00:00",
-      "summary": "The two plan to explore the use of stablecoins for in-game payments and develop infrastructure linking digital wallets to bank accounts.",
-      "title_es": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games"
-    },
-    {
-      "id": "37ebeca496cc",
-      "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-      "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-      "source": "coindesk",
-      "published": "2026-12-01T06:35:42+00:00",
-      "summary": "",
-      "title_es": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical"
-    },
-    {
-      "id": "e59b4caca04e",
-      "title": "House Democrats seek broader prediction market ban for top officials",
-      "link": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
-      "source": "theblock",
-      "published": "2026-12-01T06:21:02+00:00",
-      "summary": "It would also require officials to disclose all prediction market trades and certify that they did not engage in prohibited trades.",
-      "title_es": "House Democrats seek broader prediction market ban for top officials"
-    },
-    {
-      "id": "ee00f3f9d7f3",
-      "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-      "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
-      "source": "coindesk",
-      "published": "2026-12-01T05:41:39+00:00",
-      "summary": "",
-      "title_es": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first"
-    },
-    {
-      "id": "5d72ed6c044f",
-      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-      "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T04:30:35+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M341PM2NEVWDHH81XGPNVJZ5/purse-key-keyboard-sponsor3-1.jpg\"",
-      "title_es": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant"
-    },
-    {
-      "id": "fc40df6af7cb",
-      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-      "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-      "source": "coindesk",
-      "published": "2026-12-01T04:24:06+00:00",
-      "summary": "",
-      "title_es": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC"
-    },
-    {
-      "id": "35ce08424339",
-      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-      "link": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-01T00:37:27+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Anthropic tests 14-day ‘speed limit’ on AI models building successors\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8QGFHRFEW7C7Q44PEZJ0TNY/hi-training-vs-testing-data-in-machine-le",
-      "title_es": "Anthropic tests 14-day ‘speed limit’ on AI models building successors"
-    },
-    {
-      "id": "897a6ca837ac",
-      "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
-      "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-11-30T23:54:05+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Cosmos Hub eyes restart after 12-hour emergency shutdown\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg\" /><",
-      "title_es": "Cosmos Hub eyes restart after 12-hour emergency shutdown"
-    },
-    {
-      "id": "65357075d397",
-      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-      "source": "coindesk",
-      "published": "2026-11-30T23:29:27+00:00",
-      "summary": "",
-      "title_es": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences"
-    },
-    {
-      "id": "29f6c0df7114",
-      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-      "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-      "source": "decrypt",
-      "published": "2026-11-30T23:26:02+00:00",
-      "summary": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
-      "title_es": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features"
-    },
-    {
-      "id": "8d4e8dd2ac6f",
-      "title": "U.S. Senate committee advances CFTC nominees to final vote",
-      "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-      "source": "coindesk",
-      "published": "2026-11-30T23:14:31+00:00",
-      "summary": "",
-      "title_es": "U.S. Senate committee advances CFTC nominees to final vote"
-    },
-    {
-      "id": "9cf7abfabac9",
-      "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-      "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
-      "source": "decrypt",
-      "published": "2026-11-30T22:46:03+00:00",
-      "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
-      "title_es": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet"
-    },
-    {
-      "id": "06a5fdcef803",
-      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-      "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-11-30T22:42:35+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"USD1 recovered its peg, but can Gate’s customers get their tokens back on time?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.",
-      "title_es": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?"
-    },
-    {
-      "id": "63e7639910b2",
-      "title": "Mercado Bitcoin restores more trading services after $49M hack",
-      "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-11-30T22:37:43+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Mercado Bitcoin restores more trading services after $49M hack\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg\" /><",
-      "title_es": "Mercado Bitcoin restores more trading services after $49M hack"
-    },
-    {
-      "id": "3f9392a85549",
-      "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
-      "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
-      "source": "decrypt",
-      "published": "2026-11-30T22:19:34+00:00",
-      "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
-      "title_es": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky"
-    },
-    {
-      "id": "315dcb280d52",
-      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
-      "link": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-11-30T22:16:24+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exp",
-      "title_es": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch"
-    },
-    {
-      "id": "05ed7a4f74df",
-      "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-      "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-      "source": "decrypt",
-      "published": "2026-11-30T21:26:02+00:00",
-      "summary": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
-      "title_es": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI"
-    },
-    {
-      "id": "41d7aa55c3d5",
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-      "source": "coindesk",
-      "published": "2026-11-30T20:38:01+00:00",
-      "summary": "",
-      "title_es": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe"
-    },
-    {
-      "id": "c4d981d2fcac",
-      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
-      "source": "decrypt",
-      "published": "2026-11-30T20:26:02+00:00",
-      "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
-      "title_es": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November"
-    },
-    {
-      "id": "3f33ffe30a77",
-      "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
-      "link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
-      "source": "decrypt",
-      "published": "2026-11-30T19:36:02+00:00",
-      "summary": "Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan.",
-      "title_es": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship"
-    },
-    {
-      "id": "dc436c87f6a9",
-      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
-      "link": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
-      "source": "coindesk",
-      "published": "2026-11-30T19:09:31+00:00",
-      "summary": "",
-      "title_es": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders"
-    },
-    {
-      "id": "cc9021fd9022",
-      "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-      "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-      "source": "decrypt",
-      "published": "2026-11-30T18:48:50+00:00",
-      "summary": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
-      "title_es": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile"
-    },
-    {
-      "id": "85932b703cd7",
-      "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
-      "link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
-      "source": "decrypt",
-      "published": "2026-11-30T17:46:02+00:00",
-      "summary": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.",
-      "title_es": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked"
-    },
-    {
-      "id": "6faf1ecd74f8",
-      "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
-      "link": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
-      "source": "decrypt",
-      "published": "2026-11-30T17:11:58+00:00",
-      "summary": "Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.",
-      "title_es": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets"
-    },
-    {
-      "id": "2a15725c89f2",
-      "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
-      "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
-      "source": "decrypt",
-      "published": "2026-11-30T16:36:27+00:00",
-      "summary": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
-      "title_es": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says"
-    },
-    {
-      "id": "4fea660faa84",
-      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
-      "link": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
-      "source": "decrypt",
-      "published": "2026-11-30T16:07:17+00:00",
-      "summary": "A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree.",
-      "title_es": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable"
     },
     {
       "id": "2fd5924ee885",
@@ -990,60 +1134,6 @@
       "published": "2026-11-27T10:16:06+00:00",
       "summary": "<p>Bitcoin Hyper holders can claim HYPER tokens or stake them at TGE. Here's how to claim and add the token to your wallet.</p>\n<p>The post <a href=\"https://cryptonews.com/news/bitcoin-hyper-holders-guide-how-to-trade-and-access-your-tokens/\">Bitcoin Hyper Holders Guide: How to Trade and Access Your",
       "title_es": "Bitcoin Hyper Holders Guide: How to Trade and Access Your Tokens"
-    },
-    {
-      "id": "85c463fa22a3",
-      "title": "Swiss Bitcoin ETF: Bitcoin Wasn’t the Problem, Institutional Rules Were – BIT CEO",
-      "link": "https://cryptonews.com/news/swiss-bitcoin-etf-bit-ceo-exclusive/",
-      "source": "cryptonews",
-      "published": "2026-11-27T10:15:48+00:00",
-      "summary": "<p>Swiss Bitcoin ETF launches with $20M as BIT CEO tells CryptoNews why fund structures could unlock institutional BTC demand.</p>\n<p>The post <a href=\"https://cryptonews.com/news/swiss-bitcoin-etf-bit-ceo-exclusive/\">Swiss Bitcoin ETF: Bitcoin Wasn&#8217;t the Problem, Institutional Rules Were &#82",
-      "title_es": "Swiss Bitcoin ETF: Bitcoin Wasn’t the Problem, Institutional Rules Were – BIT CEO"
-    },
-    {
-      "id": "2d4b8a86c6c1",
-      "title": "LIVE – Crypto News Today: Why Is Bitcoin Up? Gold and Wall Street Rally Fuel BTC Bounce",
-      "link": "https://cryptonews.com/news/bitcoin-rises-from-grave-black-friday-crypto-news/",
-      "source": "cryptonews",
-      "published": "2026-11-27T07:18:34+00:00",
-      "summary": "<p>Bitcoin is clawing its way back this Black Friday as global markets rally, offering crypto a glimmer of hope after weeks of bad news.</p>\n<p>The post <a href=\"https://cryptonews.com/news/bitcoin-rises-from-grave-black-friday-crypto-news/\">LIVE &#8211; Crypto News Today: Why Is Bitcoin Up? Gold an",
-      "title_es": "LIVE – Crypto News Today: Why Is Bitcoin Up? Gold and Wall Street Rally Fuel BTC Bounce"
-    },
-    {
-      "id": "5bb15cd008cc",
-      "title": "Elon Musk’s Grok AI Predicts a Huge XRP Price Reversal: Could This Happen?",
-      "link": "https://cryptonews.com/news/elon-musks-grok-ai-predicts-a-huge-xrp-price-reversal/",
-      "source": "cryptonews",
-      "published": "2026-11-26T20:05:00+00:00",
-      "summary": "<p>XRP is at a pivotal moment, and Elon Musk&#8217;s Grok AI predicts it could launch into an entirely new valuation universe by the start of 2027. After a prolonged, punishing downtrend that erased much of its value, the token is showing the first credible signs that a major bottom may be forming. ",
-      "title_es": "Elon Musk’s Grok AI Predicts a Huge XRP Price Reversal: Could This Happen?"
-    },
-    {
-      "id": "e36d6ab92fc0",
-      "title": "Will Crypto Recover? Does BTC Reclaiming $60K Offer Hope?",
-      "link": "https://cryptonews.com/news/will-crypto-recover-does-btc-reclaiming-60k/",
-      "source": "cryptonews",
-      "published": "2026-11-26T19:32:00+00:00",
-      "summary": "<p>Will Crypto Recover? Everyone is wondering this right now after the entire crypto market surged around +2% overnight. An Optimistic Look After Bitcoin’s Rebound Above $ 60,000. The cryptocurrency market delivered a welcome dose of relief over the past 24 hours. Bitcoin reclaimed the $60,000 level",
-      "title_es": "Will Crypto Recover? Does BTC Reclaiming $60K Offer Hope?"
-    },
-    {
-      "id": "3496a1d35d53",
-      "title": "XRP News: Thanksgiving Rally or December 1 Supply Shock?",
-      "link": "https://cryptonews.com/news/xrp-news-thanksgiving-rally-december-1-unlock/",
-      "source": "cryptonews",
-      "published": "2026-11-26T18:34:00+00:00",
-      "summary": "<p>XRP heads into Thanksgiving with $1 in sight, as crypto news turns to past holiday rallies and Ripple's December escrow unlock.</p>\n<p>The post <a href=\"https://cryptonews.com/news/xrp-news-thanksgiving-rally-december-1-unlock/\">XRP News: Thanksgiving Rally or December 1 Supply Shock?</a> appeare",
-      "title_es": "XRP News: Thanksgiving Rally or December 1 Supply Shock?"
-    },
-    {
-      "id": "8c8fe87fe566",
-      "title": "Anthropic Claude AI Predicts ‘Why Is Crypto Up Today’: BTC to $450K?",
-      "link": "https://cryptonews.com/news/anthropic-claude-ai-predicts-why-is-crypto-up-today-btc/",
-      "source": "cryptonews",
-      "published": "2026-11-26T17:58:00+00:00",
-      "summary": "<p>Anthropic&#8217;s Claude AI predicts that Bitcoin is quietly setting the stage for a move that could rewrite every previous cycle high by early 2027. Despite heavy selling pressure, persistent ETF outflows, and extreme fear that has dominated recent weeks, a handful of structural developments are",
-      "title_es": "Anthropic Claude AI Predicts ‘Why Is Crypto Up Today’: BTC to $450K?"
     }
   ]
 }
