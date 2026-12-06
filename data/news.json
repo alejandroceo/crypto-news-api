@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:59:17.375123+00:00",
+  "updated_at": "2026-12-06T17:35:32.339588+00:00",
   "count": 115,
   "sources": [
     "coindesk",
@@ -10,6 +10,141 @@
     "cryptonews"
   ],
   "items": [
+    {
+      "id": "5eb7e38f1006",
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "source": "theblock",
+      "published": "2026-12-06T17:14:44+00:00",
+      "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+      "title_es": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds"
+    },
+    {
+      "id": "af07b2adae79",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "source": "coindesk",
+      "published": "2026-12-06T16:31:23+00:00",
+      "summary": "",
+      "title_es": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week"
+    },
+    {
+      "id": "a70d758e0ba9",
+      "title": "Perplexity AI Predicts a Monster XRP Rebound to $3.25: Could This Happen?",
+      "link": "https://cryptonews.com/news/perplexity-ai-predicts-monster-xrp-rebound-3-25/",
+      "source": "cryptonews",
+      "published": "2026-12-06T16:14:54+00:00",
+      "summary": "<p>Perplexity AI's single final number for XRP on December 31, 2027 is $3.25, with a bear case of $0.35 and a bull case of $9.00.</p>\n<p>The post <a href=\"https://cryptonews.com/news/perplexity-ai-predicts-monster-xrp-rebound-3-25/\">Perplexity AI Predicts a Monster XRP Rebound to $3.25: Could This H",
+      "title_es": "Perplexity AI Predicts a Monster XRP Rebound to $3.25: Could This Happen?"
+    },
+    {
+      "id": "0273589d0d08",
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "source": "decrypt",
+      "published": "2026-12-06T16:01:03+00:00",
+      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+      "title_es": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop"
+    },
+    {
+      "id": "3400aa3263a0",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "source": "decrypt",
+      "published": "2026-12-06T15:18:20+00:00",
+      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "title_es": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw"
+    },
+    {
+      "id": "552e43ae5e35",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-06T14:20:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today?",
+      "title_es": "Here’s what happened in crypto today"
+    },
+    {
+      "id": "4fa82cd7bb2b",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-06T14:08:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Payward wins conditional OCC approval for US national trust bank\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-f",
+      "title_es": "Payward wins conditional OCC approval for US national trust bank"
+    },
+    {
+      "id": "6e0c220342dd",
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+      "source": "decrypt",
+      "published": "2026-12-06T14:01:02+00:00",
+      "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+      "title_es": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding"
+    },
+    {
+      "id": "99586301007c",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-06T14:00:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"France’s DeFi liability proposal could leave platforms paying\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg\" /></p>",
+      "title_es": "France’s DeFi liability proposal could leave platforms paying"
+    },
+    {
+      "id": "f7518f4a1cda",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "source": "decrypt",
+      "published": "2026-12-06T11:37:58+00:00",
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "title_es": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI"
+    },
+    {
+      "id": "7c95e02add3b",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-06T10:40:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Meta has cut 1.5M teen accounts following Australia social media ban: Reuters\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law",
+      "title_es": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters"
+    },
+    {
+      "id": "bd5c62e27add",
+      "title": "DeepSeek AI Predicts a Wild Bitcoin Rebound to $72,000: Could ETH Still Win?",
+      "link": "https://cryptonews.com/news/deepseek-ai-predicts-bitcoin-rebound-72000-eth-winner/",
+      "source": "cryptonews",
+      "published": "2026-12-06T10:32:45+00:00",
+      "summary": "<p>DeepSeek AI predicts Bitcoin could climb to $72,000 by December 31, 2027, a gain of roughly 60%, but picks Ethereum as the bigger winner at $2,400.</p>\n<p>The post <a href=\"https://cryptonews.com/news/deepseek-ai-predicts-bitcoin-rebound-72000-eth-winner/\">DeepSeek AI Predicts a Wild Bitcoin Rebo",
+      "title_es": "DeepSeek AI Predicts a Wild Bitcoin Rebound to $72,000: Could ETH Still Win?"
+    },
+    {
+      "id": "0004f5d681f6",
+      "title": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals",
+      "link": "https://cryptonews.com/news/cftc-sports-event-contracts-rule/",
+      "source": "cryptonews",
+      "published": "2026-12-06T08:14:09+00:00",
+      "summary": "<p>The CFTC finalized a rule on December 4 creating a case-by-case framework for sports event contracts, and Kalshi says it could unravel two appeals losses.</p>\n<p>The post <a href=\"https://cryptonews.com/news/cftc-sports-event-contracts-rule/\">CFTC finalizes sports event contracts rule; Kalshi eye",
+      "title_es": "CFTC finalizes sports event contracts rule; Kalshi eyes two appeals"
+    },
+    {
+      "id": "ee1eb18dc5c6",
+      "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027",
+      "link": "https://cryptonews.com/news/bitcoin-core-devs-post-quantum-proposals-january-2027/",
+      "source": "cryptonews",
+      "published": "2026-12-06T08:13:54+00:00",
+      "summary": "<p>Nine Bitcoin Core developers have committed to drafting post-quantum signature proposals for Bitcoin by the end of January 2027.</p>\n<p>The post <a href=\"https://cryptonews.com/news/bitcoin-core-devs-post-quantum-proposals-january-2027/\">Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End",
+      "title_es": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027"
+    },
+    {
+      "id": "1589492e47aa",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-06T07:40:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg\" /></p><p>Th",
+      "title_es": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat"
+    },
     {
       "id": "008e9b837fe3",
       "title": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024",
@@ -39,12 +174,12 @@
     },
     {
       "id": "712e2e2cde3d",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "source": "coindesk",
       "published": "2026-12-05T17:56:00+00:00",
       "summary": "",
-      "title_es": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat"
+      "title_es": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat"
     },
     {
       "id": "fcc3a9978fdd",
@@ -90,15 +225,6 @@
       "published": "2026-12-05T15:34:56+00:00",
       "summary": "<p>ChatGPT says Chainlink is deeply oversold near its 90-day low, and that a sustained break above $15.44 could open a path to $20-$25 by the end of 2027.</p>\n<p>The post <a href=\"https://cryptonews.com/news/chatgpt-predicts-chainlink-link-reversal-25/\">Sam Altman&#8217;s ChatGPT Predicts a Wild Rev",
       "title_es": "Sam Altman’s ChatGPT Predicts a Wild Reversal for Chainlink (LINK): Can It Hit $25?"
-    },
-    {
-      "id": "552e43ae5e35",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-05T14:31:00+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today?",
-      "title_es": "Here’s what happened in crypto today"
     },
     {
       "id": "c6d133cbfcf6",
@@ -668,15 +794,6 @@
       "title_es": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally"
     },
     {
-      "id": "f4f208fe39b8",
-      "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-      "source": "theblock",
-      "published": "2026-12-04T11:31:59+00:00",
-      "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
-      "title_es": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’"
-    },
-    {
       "id": "5f091d70a770",
       "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
       "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
@@ -812,51 +929,6 @@
       "title_es": "Quantum scare makes bitcoin nearly 3 times more risky than gold"
     },
     {
-      "id": "df759dbbe443",
-      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-      "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-      "source": "coindesk",
-      "published": "2026-12-04T06:05:43+00:00",
-      "summary": "",
-      "title_es": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean"
-    },
-    {
-      "id": "a770edfe1a2e",
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-04T04:52:59+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stas",
-      "title_es": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’"
-    },
-    {
-      "id": "bb5fa7c8d948",
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-04T00:37:19+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump signs law making data centers pay their own grid costs\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg\" /></p><p>The law covers AI dat",
-      "title_es": "Trump signs law making data centers pay their own grid costs"
-    },
-    {
-      "id": "d908902424d7",
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-03T22:27:13+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg\" /></p><p>Ja",
-      "title_es": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express"
-    },
-    {
-      "id": "0d105bba6c69",
-      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-      "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-03T22:10:02+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Upbit parent co-founder tenders resignation over regulatory hurdles\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png\" /></p><p>Dunamu",
-      "title_es": "Upbit parent co-founder tenders resignation over regulatory hurdles"
-    },
-    {
       "id": "69ccbb3e306f",
       "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
       "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
@@ -920,15 +992,6 @@
       "title_es": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears"
     },
     {
-      "id": "c4a11990ada7",
-      "title": "This Week, Crypto Remembered What Its Name Means",
-      "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-      "source": "decrypt",
-      "published": "2026-12-03T16:31:02+00:00",
-      "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
-      "title_es": "This Week, Crypto Remembered What Its Name Means"
-    },
-    {
       "id": "dff0aaad0e83",
       "title": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks",
       "link": "https://cryptonews.com/news/fdic-hill-stablecoin-deposit-insurance-fund/",
@@ -938,15 +1001,6 @@
       "title_es": "FDIC chair tells Congress deposit insurance fund should not rescue failed stablecoin banks"
     },
     {
-      "id": "251c08321e21",
-      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-      "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-      "source": "decrypt",
-      "published": "2026-12-03T14:01:03+00:00",
-      "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.",
-      "title_es": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base"
-    },
-    {
       "id": "3c151383aa16",
       "title": "Anthropic’s Claude AI Predicts a Wild Ethereum (ETH) Rebound: Could $2,300 Happen?",
       "link": "https://cryptonews.com/news/claude-ai-ethereum-price-prediction-2300-2027/",
@@ -954,24 +1008,6 @@
       "published": "2026-12-03T13:53:47+00:00",
       "summary": "<p>Anthropic's Claude AI sketches a bear, base and bull scenario for Ethereum through December 2027 and lands on a final number of $2,300.</p>\n<p>The post <a href=\"https://cryptonews.com/news/claude-ai-ethereum-price-prediction-2300-2027/\">Anthropic&#8217;s Claude AI Predicts a Wild Ethereum (ETH) R",
       "title_es": "Anthropic’s Claude AI Predicts a Wild Ethereum (ETH) Rebound: Could $2,300 Happen?"
-    },
-    {
-      "id": "bfd99fb67003",
-      "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-      "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-      "source": "decrypt",
-      "published": "2026-12-03T13:52:44+00:00",
-      "summary": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
-      "title_es": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE"
-    },
-    {
-      "id": "31ae9d87a164",
-      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-      "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-      "source": "decrypt",
-      "published": "2026-12-03T13:19:41+00:00",
-      "summary": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.",
-      "title_es": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now"
     },
     {
       "id": "a19ecd007bff",
@@ -1008,42 +1044,6 @@
       "published": "2026-12-02T16:10:48+00:00",
       "summary": "<p>Meta's Llama sketches a hypothetical bull run starting in January 2028 that could lift Cardano from $0.1471 to a peak near $2.20 by June 2028.</p>\n<p>The post <a href=\"https://cryptonews.com/news/meta-ai-predicts-cardano-ada-bull-run-2-20/\">Mark Zuckerberg&#8217;s Meta AI Predicts a Monster Carda",
       "title_es": "Mark Zuckerberg’s Meta AI Predicts a Monster Cardano ADA Rally: Could It Hit $2.20?"
-    },
-    {
-      "id": "a20c2f123caa",
-      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets",
-      "link": "https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/",
-      "source": "cryptonews",
-      "published": "2026-12-02T08:46:36+00:00",
-      "summary": "<p>The OCC cut its 2027 assessment rates by 25% and will bill stablecoin reserve assets at a 35% discount from the September 30, 2027 collection.</p>\n<p>The post <a href=\"https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/\">OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin",
-      "title_es": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets"
-    },
-    {
-      "id": "8bf72360acc9",
-      "title": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable",
-      "link": "https://cryptonews.com/news/cftc-24-7-trading-roundtable-participants/",
-      "source": "cryptonews",
-      "published": "2026-12-02T08:44:15+00:00",
-      "summary": "<p>The CFTC named Coinbase, Circle Internet Group, Kalshi, Backpack and Goldman Sachs for its Dec. 15 roundtable on moving derivatives markets to 24/7 trading.</p>\n<p>The post <a href=\"https://cryptonews.com/news/cftc-24-7-trading-roundtable-participants/\">CFTC names Coinbase, Goldman, CME and crypt",
-      "title_es": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable"
-    },
-    {
-      "id": "72fce85819e8",
-      "title": "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
-      "link": "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/",
-      "source": "cryptonews",
-      "published": "2026-12-01T20:36:54+00:00",
-      "summary": "<p>Ripple and other validators withdrew their votes on Tuesday after a final formal verification round found issues, cancelling the Dec. 9 and Dec. 11 activation dates.</p>\n<p>The post <a href=\"https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/\">Ripple and validators pull ",
-      "title_es": "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch"
-    },
-    {
-      "id": "f74f4d19a541",
-      "title": "Elon Musk’s Grok AI Predicts a Wild 5x Bull Case for SHIB: Could This Happen?",
-      "link": "https://cryptonews.com/news/grok-ai-predicts-shib-price-2027-bull-case/",
-      "source": "cryptonews",
-      "published": "2026-12-01T10:33:03+00:00",
-      "summary": "<p>Grok lays out bear, base and bull scenarios for Shiba Inu through December 31, 2027, with a single final number of $0.0000050.</p>\n<p>The post <a href=\"https://cryptonews.com/news/grok-ai-predicts-shib-price-2027-bull-case/\">Elon Musk&#8217;s Grok AI Predicts a Wild 5x Bull Case for SHIB: Could T",
-      "title_es": "Elon Musk’s Grok AI Predicts a Wild 5x Bull Case for SHIB: Could This Happen?"
     }
   ]
 }
