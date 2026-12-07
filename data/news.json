@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:35:32.339588+00:00",
+  "updated_at": "2026-12-07T02:11:26.039424+00:00",
   "count": 115,
   "sources": [
     "coindesk",
@@ -11,6 +11,69 @@
   ],
   "items": [
     {
+      "id": "12e9af290213",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-07T00:57:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"NSA mulls restrictions on AI-powered cryptography research: Reuters\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg\"",
+      "title_es": "NSA mulls restrictions on AI-powered cryptography research: Reuters"
+    },
+    {
+      "id": "37e62c71d445",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-06T23:49:31+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-h",
+      "title_es": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says"
+    },
+    {
+      "id": "7301da982e04",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-06T23:18:18+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg\" /></p>",
+      "title_es": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest"
+    },
+    {
+      "id": "f9bd86f7bc06",
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "source": "theblock",
+      "published": "2026-12-06T22:39:01+00:00",
+      "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+      "title_es": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase"
+    },
+    {
+      "id": "49ff5c26de5a",
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "source": "theblock",
+      "published": "2026-12-06T21:53:21+00:00",
+      "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+      "title_es": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters"
+    },
+    {
+      "id": "616c14c8d0cd",
+      "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+      "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "source": "theblock",
+      "published": "2026-12-06T20:13:40+00:00",
+      "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+      "title_es": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’"
+    },
+    {
+      "id": "bfe90749afd2",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "source": "coindesk",
+      "published": "2026-12-06T19:30:00+00:00",
+      "summary": "",
+      "title_es": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto"
+    },
+    {
       "id": "5eb7e38f1006",
       "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
@@ -21,12 +84,12 @@
     },
     {
       "id": "af07b2adae79",
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
       "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
       "source": "coindesk",
       "published": "2026-12-06T16:31:23+00:00",
       "summary": "",
-      "title_es": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week"
+      "title_es": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse"
     },
     {
       "id": "a70d758e0ba9",
@@ -686,15 +749,6 @@
       "title_es": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks"
     },
     {
-      "id": "7b209b631bde",
-      "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-      "source": "theblock",
-      "published": "2026-12-04T15:41:36+00:00",
-      "summary": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group.",
-      "title_es": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight"
-    },
-    {
       "id": "eda0c9c2474d",
       "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
       "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
@@ -702,15 +756,6 @@
       "published": "2026-12-04T15:10:31+00:00",
       "summary": "",
       "title_es": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade"
-    },
-    {
-      "id": "28039147a5f4",
-      "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
-      "source": "theblock",
-      "published": "2026-12-04T13:59:19+00:00",
-      "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.",
-      "title_es": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security"
     },
     {
       "id": "5257df6b419b",
@@ -747,15 +792,6 @@
       "published": "2026-12-04T13:01:00+00:00",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"BlackRock says L2 fee sharing may improve Ether value accrual\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg\" /></p><p>BlackRock sai",
       "title_es": "BlackRock says L2 fee sharing may improve Ether value accrual"
-    },
-    {
-      "id": "be787c6465a8",
-      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-      "source": "theblock",
-      "published": "2026-12-04T12:39:57+00:00",
-      "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
-      "title_es": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI"
     },
     {
       "id": "ff416b5ce2bd",
@@ -875,15 +911,6 @@
       "title_es": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’"
     },
     {
-      "id": "8c985ef63f81",
-      "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-      "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-04T09:40:24+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hardware wallet implants may share a source, Mark Karpelès says\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png\" /></p><p>Three implant variant",
-      "title_es": "Hardware wallet implants may share a source, Mark Karpelès says"
-    },
-    {
       "id": "794236ebd35b",
       "title": "Congress sends Trump bill making bitcoin miners and data centers pay their own grid costs",
       "link": "https://cryptonews.com/news/congress-bill-bitcoin-miners-grid-costs/",
@@ -900,33 +927,6 @@
       "published": "2026-12-04T08:09:31+00:00",
       "summary": "<p>Binance confirmed it received 27.82 million USD1 recovered from its $6.3 billion hack, as the Trump-linked stablecoin saw $331 million redeemed in two days.</p>\n<p>The post <a href=\"https://cryptonews.com/news/binance-usd1-recovery-331m-redemptions/\">Binance Claws Back $27.8M in Stolen USD1 From ",
       "title_es": "Binance Claws Back $27.8M in Stolen USD1 From $6.3B Hack as Stablecoin Bleeds $331M"
-    },
-    {
-      "id": "da2314aaae5d",
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-04T07:52:32+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into",
-      "title_es": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings"
-    },
-    {
-      "id": "8a883a5e5b96",
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-04T07:17:55+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum’s next post-quantum test puts 65,536 validators on the clock\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg\" /></p><",
-      "title_es": "Ethereum’s next post-quantum test puts 65,536 validators on the clock"
-    },
-    {
-      "id": "506efc3b866c",
-      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-      "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-      "source": "coindesk",
-      "published": "2026-12-04T06:48:07+00:00",
-      "summary": "",
-      "title_es": "Quantum scare makes bitcoin nearly 3 times more risky than gold"
     },
     {
       "id": "69ccbb3e306f",
