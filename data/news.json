@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:01:33.112797+00:00",
+  "updated_at": "2026-12-13T00:46:55.134185+00:00",
   "count": 125,
   "sources": [
     "coindesk",
@@ -11,6 +11,150 @@
   ],
   "items": [
     {
+      "id": "37ce207b31c0",
+      "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "source": "theblock",
+      "published": "2026-12-12T21:12:07+00:00",
+      "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+      "title_es": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’"
+    },
+    {
+      "id": "34ddec6afda9",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "source": "theblock",
+      "published": "2026-12-12T19:01:02+00:00",
+      "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+      "title_es": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses"
+    },
+    {
+      "id": "ba117c4fdb40",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "source": "coindesk",
+      "published": "2026-12-12T18:55:27+00:00",
+      "summary": "",
+      "title_es": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits"
+    },
+    {
+      "id": "b0605348e134",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "source": "coindesk",
+      "published": "2026-12-12T17:43:48+00:00",
+      "summary": "",
+      "title_es": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error"
+    },
+    {
+      "id": "d745298b6c53",
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "source": "coindesk",
+      "published": "2026-12-12T17:16:39+00:00",
+      "summary": "",
+      "title_es": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits"
+    },
+    {
+      "id": "38db87aa01df",
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "source": "coindesk",
+      "published": "2026-12-12T16:55:48+00:00",
+      "summary": "",
+      "title_es": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo"
+    },
+    {
+      "id": "4b7e0b15fe78",
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "source": "theblock",
+      "published": "2026-12-12T16:12:33+00:00",
+      "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+      "title_es": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds"
+    },
+    {
+      "id": "1f0e104b5c89",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "source": "decrypt",
+      "published": "2026-12-12T15:01:03+00:00",
+      "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "title_es": "How AI Is Hunting Bugs in Crypto Code and Cryptography"
+    },
+    {
+      "id": "cc639a28076e",
+      "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
+      "link": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-12T15:00:16+00:00",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=XPUGbtlr7UU\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/XPUGbtlr7UU/hqdefault.jpg\" /><span>&#965",
+      "title_es": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose"
+    },
+    {
+      "id": "be74ffa64da1",
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "source": "coindesk",
+      "published": "2026-12-12T15:00:00+00:00",
+      "summary": "",
+      "title_es": "A 'Darwinian market' is coming, and Fed is the reason"
+    },
+    {
+      "id": "779625549438",
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "source": "coindesk",
+      "published": "2026-12-12T13:38:00+00:00",
+      "summary": "",
+      "title_es": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide"
+    },
+    {
+      "id": "552e43ae5e35",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-12T13:19:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today?",
+      "title_es": "Here’s what happened in crypto today"
+    },
+    {
+      "id": "181ba37cdaf4",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-12T12:02:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase chief Armstrong says crypto will become preferred currency of AI\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg\" /></p>",
+      "title_es": "Coinbase chief Armstrong says crypto will become preferred currency of AI"
+    },
+    {
+      "id": "e5db60a1c915",
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-12T09:13:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg\" /></p><p>As",
+      "title_es": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report"
+    },
+    {
+      "id": "402d4cbd2596",
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-12T06:44:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-",
+      "title_es": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says"
+    },
+    {
+      "id": "99d69aae4c6d",
+      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+      "source": "theblock",
+      "published": "2026-12-12T05:40:00+00:00",
+      "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+      "title_es": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more"
+    },
+    {
       "id": "bec7ef08ca2f",
       "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
       "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
@@ -18,15 +162,6 @@
       "published": "2026-12-11T23:38:01+00:00",
       "summary": "",
       "title_es": "After AI ate the seed funding, crypto venture faces 2027 reckoning"
-    },
-    {
-      "id": "552e43ae5e35",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-11T21:57:21+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today?",
-      "title_es": "Here’s what happened in crypto today"
     },
     {
       "id": "f47c7a8be830",
@@ -641,15 +776,6 @@
       "title_es": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China"
     },
     {
-      "id": "1571201188aa",
-      "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
-      "link": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
-      "source": "bitcoinmagazine",
-      "published": "2026-12-10T21:03:11+00:00",
-      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Doomberg-Says-Bitcoin-Could-Harden-Itself-Against-Quantum-Before-Banks-Do.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitco",
-      "title_es": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do"
-    },
-    {
       "id": "ce5f5e10de59",
       "title": "Ethereum weighs greater power for large validators to counter quantum threats",
       "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -740,24 +866,6 @@
       "title_es": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat"
     },
     {
-      "id": "48747747eb18",
-      "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
-      "link": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
-      "source": "coindesk",
-      "published": "2026-12-10T18:01:59+00:00",
-      "summary": "",
-      "title_es": "How the Trump family's crypto venture became lender, borrower and depositor all at once"
-    },
-    {
-      "id": "470b0ffe5e49",
-      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-      "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-10T17:56:41+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Nasdaq steps up tokenization push with plans for 2027 stock trading venue\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png\" /></p>",
-      "title_es": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue"
-    },
-    {
       "id": "9efdcd500521",
       "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
       "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
@@ -776,33 +884,6 @@
       "title_es": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal"
     },
     {
-      "id": "f0bf589b9222",
-      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-10T17:30:39+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US inflation holds at 3.7%, offers little relief for battered crypto markets\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.",
-      "title_es": "US inflation holds at 3.7%, offers little relief for battered crypto markets"
-    },
-    {
-      "id": "ab94d51115f8",
-      "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
-      "link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
-      "source": "theblock",
-      "published": "2026-12-10T17:28:01+00:00",
-      "summary": "Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto.",
-      "title_es": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports"
-    },
-    {
-      "id": "832032cc5a3f",
-      "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
-      "source": "theblock",
-      "published": "2026-12-10T17:15:02+00:00",
-      "summary": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.",
-      "title_es": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March"
-    },
-    {
       "id": "41169fae51ac",
       "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
       "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
@@ -810,78 +891,6 @@
       "published": "2026-12-10T17:06:15+00:00",
       "summary": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
       "title_es": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit"
-    },
-    {
-      "id": "a73f1f0448ec",
-      "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-      "link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
-      "source": "coindesk",
-      "published": "2026-12-10T17:02:39+00:00",
-      "summary": "",
-      "title_es": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit"
-    },
-    {
-      "id": "65d1b081662e",
-      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-      "source": "theblock",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024. In the same five days, a UK bank, a coalition of U.S. banks and Wall Street’s central securities depository all moved their tokenization plans forwar",
-      "title_es": "Tokenized Treasuries Now Pay More Yield Than Aave"
-    },
-    {
-      "id": "661acf36293e",
-      "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
-      "source": "theblock",
-      "published": "2026-12-10T16:58:31+00:00",
-      "summary": "Strategy's Michael Saylor and Phong Le and Strive's Jeff Walton said markets have overreacted to Bitcoin's quantum risks.",
-      "title_es": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX"
-    },
-    {
-      "id": "1a424f999620",
-      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-10T16:45:07+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-",
-      "title_es": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets"
-    },
-    {
-      "id": "363a28897350",
-      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-      "link": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
-      "source": "coindesk",
-      "published": "2026-12-10T16:25:10+00:00",
-      "summary": "",
-      "title_es": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins"
-    },
-    {
-      "id": "e69844fdae4a",
-      "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
-      "source": "coindesk",
-      "published": "2026-12-10T16:12:47+00:00",
-      "summary": "",
-      "title_es": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes"
-    },
-    {
-      "id": "64dbca80209d",
-      "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-      "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-      "source": "coindesk",
-      "published": "2026-12-10T15:20:32+00:00",
-      "summary": "",
-      "title_es": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq"
-    },
-    {
-      "id": "a3255b0232f2",
-      "title": "Selling everything is not a security plan",
-      "link": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
-      "source": "coindesk",
-      "published": "2026-12-10T15:13:14+00:00",
-      "summary": "",
-      "title_es": "Selling everything is not a security plan"
     },
     {
       "id": "f4a5a1110280",
@@ -999,15 +1008,6 @@
       "published": "2026-12-09T18:15:03+00:00",
       "summary": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
       "title_es": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter"
-    },
-    {
-      "id": "37f8747843d8",
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "source": "decrypt",
-      "published": "2026-12-09T17:19:04+00:00",
-      "summary": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
-      "title_es": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD"
     },
     {
       "id": "9d24c21fdc1e",
