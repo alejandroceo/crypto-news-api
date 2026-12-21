@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T14:59:20.383663+00:00",
-  "count": 105,
+  "updated_at": "2026-12-21T00:03:40.622200+00:00",
+  "count": 115,
   "sources": [
     "coindesk",
     "cointelegraph",
@@ -10,6 +10,60 @@
     "cryptonews"
   ],
   "items": [
+    {
+      "id": "a1603e6fed6b",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "source": "coindesk",
+      "published": "2026-12-20T22:21:27+00:00",
+      "summary": "",
+      "title_es": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules"
+    },
+    {
+      "id": "a90a5a8ac730",
+      "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "source": "theblock",
+      "published": "2026-12-20T21:48:21+00:00",
+      "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
+      "title_es": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ"
+    },
+    {
+      "id": "9c0d19e6d823",
+      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+      "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "source": "theblock",
+      "published": "2026-12-20T21:13:10+00:00",
+      "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+      "title_es": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million"
+    },
+    {
+      "id": "958623f18820",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-20T19:00:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png\"",
+      "title_es": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything"
+    },
+    {
+      "id": "eb817be0480f",
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "source": "theblock",
+      "published": "2026-12-20T18:12:08+00:00",
+      "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
+      "title_es": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’"
+    },
+    {
+      "id": "018e4b98285c",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "source": "decrypt",
+      "published": "2026-12-20T15:01:04+00:00",
+      "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+      "title_es": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months"
+    },
     {
       "id": "477949b083e6",
       "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
@@ -117,6 +171,24 @@
       "published": "2026-12-19T18:32:21+00:00",
       "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
       "title_es": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack"
+    },
+    {
+      "id": "242e7222772e",
+      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+      "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-19T18:30:04+00:00",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=2zOgSpP1Bfg\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/2zOgSpP1Bfg/hqdefault.jpg\" /><span>&#965",
+      "title_es": "America’s Energy Bottleneck is Forcing a Race for the Arctic"
+    },
+    {
+      "id": "ded78ab72a88",
+      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+      "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-19T16:00:11+00:00",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=0AGERAchdtE\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/0AGERAchdtE/hqdefault.jpg\" /><span>&#965",
+      "title_es": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum"
     },
     {
       "id": "a8d37921a3d4",
@@ -245,6 +317,15 @@
       "title_es": "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
     },
     {
+      "id": "5398fe53fa2b",
+      "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
+      "link": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-18T21:00:02+00:00",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=192E5RG-slE\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/192E5RG-slE/hqdefault.jpg\" /><span>&#965",
+      "title_es": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic"
+    },
+    {
       "id": "e568cd5039d6",
       "title": "French Parliament passes 2027 budget without stablecoin swap tax",
       "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -279,6 +360,15 @@
       "published": "2026-12-18T19:36:02+00:00",
       "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
       "title_es": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
+    },
+    {
+      "id": "bb8ca22992e7",
+      "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
+      "link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-18T19:16:12+00:00",
+      "summary": "<div class=\"rss-video-container\" style=\"margin-bottom: 20px;\"><a href=\"https://www.youtube.com/watch?v=ZpCY6NFZQpQ\" rel=\"noopener noreferrer\" style=\"display: block; text-decoration: none;\" target=\"_blank\"><img alt=\"Watch video\" src=\"https://img.youtube.com/vi/ZpCY6NFZQpQ/hqdefault.jpg\" /><span>&#965",
+      "title_es": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades"
     },
     {
       "id": "44e9bee62aa7",
@@ -335,6 +425,15 @@
       "title_es": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy"
     },
     {
+      "id": "37ac5cf6a1ea",
+      "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
+      "link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-18T16:55:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.",
+      "title_es": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin"
+    },
+    {
       "id": "57d44931d1cb",
       "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
@@ -342,6 +441,15 @@
       "published": "2026-12-18T16:53:55+00:00",
       "summary": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
       "title_es": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security"
+    },
+    {
+      "id": "af08a628ed68",
+      "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
+      "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-18T16:30:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n",
+      "title_es": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire"
     },
     {
       "id": "200d2fe2ec8e",
@@ -353,6 +461,24 @@
       "title_es": "Google’s Gemini AI Predicts a Monster Cardano Reversal: Could ADA Hit $0.85?"
     },
     {
+      "id": "ae3ba8ca7c3e",
+      "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
+      "link": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-18T15:45:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a hre",
+      "title_es": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal"
+    },
+    {
+      "id": "c485bd1df985",
+      "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
+      "link": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-18T14:49:21+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bit",
+      "title_es": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation"
+    },
+    {
       "id": "03d814c4b95c",
       "title": "Bitget secures Dubai license for spot and margin crypto trading",
       "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -360,6 +486,15 @@
       "published": "2026-12-18T14:35:31+00:00",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitget secures Dubai license for spot and margin crypto trading\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg\" /",
       "title_es": "Bitget secures Dubai license for spot and margin crypto trading"
+    },
+    {
+      "id": "b03252092a26",
+      "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-18T14:03:57+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/markets/bitcoin-price-falls-",
+      "title_es": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates"
     },
     {
       "id": "f29b0b17916e",
@@ -378,6 +513,15 @@
       "published": "2026-12-18T14:00:00+00:00",
       "summary": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
       "title_es": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes"
+    },
+    {
+      "id": "4b2c97fd8aa0",
+      "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+      "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-18T13:54:50+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/07/JPMorgan-Says-the-Real-Threat-to-Bitcoin-Isnt-Strategy-MSTR-—-Its-Private-Blockchains.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"h",
+      "title_es": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target"
     },
     {
       "id": "2d5dfe382bd9",
@@ -578,15 +722,6 @@
       "title_es": "Bitcoin developers pitch 'Waystone' to guard against quantum computers"
     },
     {
-      "id": "5f74ce2716d3",
-      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-      "source": "theblock",
-      "published": "2026-12-18T04:44:13+00:00",
-      "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
-      "title_es": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback"
-    },
-    {
       "id": "5714ab53042e",
       "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
       "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -594,15 +729,6 @@
       "published": "2026-12-18T04:43:46+00:00",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto firms make case for flexibility in Ethereum’s quantum upgrade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-",
       "title_es": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade"
-    },
-    {
-      "id": "af3e72a4daec",
-      "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-      "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
-      "source": "theblock",
-      "published": "2026-12-18T02:36:49+00:00",
-      "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
-      "title_es": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus"
     },
     {
       "id": "bdbec764cdcf",
@@ -695,15 +821,6 @@
       "title_es": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027"
     },
     {
-      "id": "899c9d262f34",
-      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-      "source": "theblock",
-      "published": "2026-12-17T20:22:00+00:00",
-      "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
-      "title_es": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears"
-    },
-    {
       "id": "44bf88214e83",
       "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
       "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
@@ -729,15 +846,6 @@
       "published": "2026-12-17T18:46:03+00:00",
       "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
       "title_es": "The SEC Just Blessed DeFi Lending—Without Writing a Rule"
-    },
-    {
-      "id": "d10a8e0b0b49",
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-17T18:45:33+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Russia, Brazil move to close gaps in crypto regulation\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png\" /></p><p>Russian lawmakers a",
-      "title_es": "Russia, Brazil move to close gaps in crypto regulation"
     },
     {
       "id": "7e70896a4e5a",
@@ -783,15 +891,6 @@
       "published": "2026-12-17T16:11:38+00:00",
       "summary": "",
       "title_es": "Crypto for Advisors: Payments, trust and AI: the year in digital assets"
-    },
-    {
-      "id": "a9e8aa329331",
-      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "source": "coindesk",
-      "published": "2026-12-17T16:09:17+00:00",
-      "summary": "",
-      "title_es": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package"
     },
     {
       "id": "86fd64a88f46",
@@ -909,15 +1008,6 @@
       "published": "2026-12-16T18:19:29+00:00",
       "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
       "title_es": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw"
-    },
-    {
-      "id": "3aebd84f7f76",
-      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-      "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-      "source": "decrypt",
-      "published": "2026-12-16T17:15:02+00:00",
-      "summary": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
-      "title_es": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount"
     },
     {
       "id": "0f5128a41d8d",
