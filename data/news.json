@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:29:28.693460+00:00",
+  "updated_at": "2026-12-22T02:29:48.475595+00:00",
   "count": 104,
   "sources": [
     "coindesk",
@@ -11,9 +11,135 @@
   ],
   "items": [
     {
-      "id": "35c5636d7f48",
+      "id": "9cd27ab3e06d",
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-22T00:25:54+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin wallet provider Casa warns of phishing after customer data breach\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-",
+      "title_es": "Bitcoin wallet provider Casa warns of phishing after customer data breach"
+    },
+    {
+      "id": "e3bb560597a3",
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-21T23:56:36+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bangladesh banks begin restoring online services after cyberattack fears\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg\" /></p><p>Dozens of lenders",
+      "title_es": "Bangladesh banks begin restoring online services after cyberattack fears"
+    },
+    {
+      "id": "01bdbaac8c4f",
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-21T23:08:15+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bank cyber incidents double in Europe as ECB flags AI, crypto risks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png\" /></p><p>An ECB ",
+      "title_es": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks"
+    },
+    {
+      "id": "552e43ae5e35",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-21T22:20:25+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today?",
+      "title_es": "Here’s what happened in crypto today"
+    },
+    {
+      "id": "f8fca683124e",
+      "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+      "source": "theblock",
+      "published": "2026-12-21T21:46:39+00:00",
+      "summary": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
+      "title_es": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme"
+    },
+    {
+      "id": "190c7e0947a6",
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-21T21:40:33+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US Congress passes bill to ban prediction market bets on war, death\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.p",
+      "title_es": "US Congress passes bill to ban prediction market bets on war, death"
+    },
+    {
+      "id": "17a8e9de2be2",
+      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-21T21:00:29+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI models cast doubt on agentic payments gaining traction in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-",
+      "title_es": "AI models cast doubt on agentic payments gaining traction in 2027"
+    },
+    {
+      "id": "76d68e8ae563",
+      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+      "source": "coindesk",
+      "published": "2026-12-21T20:52:58+00:00",
+      "summary": "",
+      "title_es": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban"
+    },
+    {
+      "id": "018f28c8473c",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-21T20:38:35+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"JPMorgan extends blockchain deposit services to Japanese lenders: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png\" /></p><p>The m",
+      "title_es": "JPMorgan extends blockchain deposit services to Japanese lenders: Report"
+    },
+    {
+      "id": "c798a8b7668a",
+      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+      "source": "coindesk",
+      "published": "2026-12-21T20:34:32+00:00",
+      "summary": "",
+      "title_es": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets"
+    },
+    {
+      "id": "4caccc0145a6",
+      "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+      "source": "theblock",
+      "published": "2026-12-21T20:33:31+00:00",
+      "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
+      "title_es": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk"
+    },
+    {
+      "id": "7caf93e89eac",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-21T19:25:26+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"BlackRock, VanEck funds rank highest in Solana token risk assessment\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg\" /></p><p>All 1",
+      "title_es": "BlackRock, VanEck funds rank highest in Solana token risk assessment"
+    },
+    {
+      "id": "f699ef6e8077",
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "source": "decrypt",
+      "published": "2026-12-21T19:01:03+00:00",
+      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+      "title_es": "Top 10 Best-Performing Crypto Assets of 2026"
+    },
+    {
+      "id": "51a1565857b4",
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-21T18:26:41+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitmine reaches 5% of Ether supply despite $11B in paper losses\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png\" /></p>",
+      "title_es": "Bitmine reaches 5% of Ether supply despite $11B in paper losses"
+    },
+    {
+      "id": "fc17c4cfaa59",
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "cointelegraph",
       "published": "2026-12-21T17:42:56+00:00",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin falls toward $45K as Iran vows to break US naval blockade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HEBC31STJ1V8Y61W60PS20/analytics-red-market-falling-drop-bitcoin-3.j",
@@ -108,15 +234,6 @@
       "published": "2026-12-21T14:28:41+00:00",
       "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
       "title_es": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase"
-    },
-    {
-      "id": "552e43ae5e35",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-21T14:08:40+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today?",
-      "title_es": "Here’s what happened in crypto today"
     },
     {
       "id": "4f93cdf8cfa0",
@@ -506,15 +623,6 @@
       "title_es": "Ethereum wallets should be quantum-safe without moving funds in 2027"
     },
     {
-      "id": "11007efaf68d",
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-20T07:43:00+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Korean crypto investors feeling quantum anxiety as they near retirement: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-strugglin",
-      "title_es": "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
-    },
-    {
       "id": "b4182f7835bb",
       "title": "Tornado Cash Ether pools shed 22,900 ETH since Drake’s ‘coming days’ exit call",
       "link": "https://cryptonews.com/news/tornado-cash-eth-outflows-drake-warning/",
@@ -578,24 +686,6 @@
       "title_es": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million"
     },
     {
-      "id": "e006fcb29d4f",
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "source": "coindesk",
-      "published": "2026-12-19T13:00:00+00:00",
-      "summary": "",
-      "title_es": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny"
-    },
-    {
-      "id": "d72ea9b9daa7",
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "source": "coindesk",
-      "published": "2026-12-19T12:39:00+00:00",
-      "summary": "",
-      "title_es": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts"
-    },
-    {
       "id": "261caed65b5f",
       "title": "Tether stops USDT issuance on Tezos and Kava, with redemptions open until December 2027",
       "link": "https://cryptonews.com/news/tether-usdt-tezos-kava-discontinued/",
@@ -632,15 +722,6 @@
       "title_es": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens"
     },
     {
-      "id": "182ca08196fc",
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-18T22:05:48+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance restricts KuCoin transactions following EU sanctions\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png\" /></p><p>The crypto exc",
-      "title_es": "Binance restricts KuCoin transactions following EU sanctions"
-    },
-    {
       "id": "4a8f91aac55a",
       "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
       "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
@@ -648,60 +729,6 @@
       "published": "2026-12-18T21:36:02+00:00",
       "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
       "title_es": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It"
-    },
-    {
-      "id": "4fcde2da4ca2",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-18T21:31:21+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-t",
-      "title_es": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’"
-    },
-    {
-      "id": "0692d212e2e3",
-      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-      "source": "theblock",
-      "published": "2026-12-18T21:16:29+00:00",
-      "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
-      "title_es": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver"
-    },
-    {
-      "id": "df5701d50ff7",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-18T21:09:22+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Texas adopts new power grid fees for Bitcoin miners, AI data centers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technol",
-      "title_es": "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
-    },
-    {
-      "id": "e568cd5039d6",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-18T20:49:01+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"French Parliament passes 2027 budget without stablecoin swap tax\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg\" /></p><p>A sepa",
-      "title_es": "French Parliament passes 2027 budget without stablecoin swap tax"
-    },
-    {
-      "id": "e1a2ad5f9434",
-      "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
-      "source": "theblock",
-      "published": "2026-12-18T20:48:09+00:00",
-      "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
-      "title_es": "Kalshi and five Native American tribes launch prediction-markets consortium"
-    },
-    {
-      "id": "319cd91e6e60",
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-18T20:42:03+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"SEC staff grants relief for Bullish, Equiniti stock tokenization\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png\" /></p><p>The decision m",
-      "title_es": "SEC staff grants relief for Bullish, Equiniti stock tokenization"
     },
     {
       "id": "9005e282445d",
@@ -722,15 +749,6 @@
       "title_es": "Coinbase Drops Identity Verification Provider After Customer Data Breach"
     },
     {
-      "id": "0cf35f833a51",
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-18T17:40:44+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin reclaims $45K as Japan raises interest rates to 31-year high\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg\" /></p><p>Bitcoi",
-      "title_es": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
-    },
-    {
       "id": "54d24a2395f6",
       "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
       "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
@@ -747,15 +765,6 @@
       "published": "2026-12-18T16:05:01+00:00",
       "summary": "<p>Google's Gemini AI says a Cardano reversal is not yet confirmed, but sketches a scenario where ADA reaches $0.85 by December 31, 2027.</p>\n<p>The post <a href=\"https://cryptonews.com/news/gemini-ai-predicts-cardano-reversal-ada-0-85/\">Google&#8217;s Gemini AI Predicts a Monster Cardano Reversal: ",
       "title_es": "Google’s Gemini AI Predicts a Monster Cardano Reversal: Could ADA Hit $0.85?"
-    },
-    {
-      "id": "03d814c4b95c",
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-18T14:35:31+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitget secures Dubai license for spot and margin crypto trading\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg\" /",
-      "title_es": "Bitget secures Dubai license for spot and margin crypto trading"
     },
     {
       "id": "5b4f70a7591b",
@@ -882,15 +891,6 @@
       "published": "2026-12-17T18:01:58+00:00",
       "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
       "title_es": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
-    },
-    {
-      "id": "b69d47e18f6e",
-      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-      "source": "decrypt",
-      "published": "2026-12-17T17:06:05+00:00",
-      "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
-      "title_es": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO"
     },
     {
       "id": "86fd64a88f46",
