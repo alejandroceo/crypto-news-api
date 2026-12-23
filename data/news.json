@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:55:49.282229+00:00",
+  "updated_at": "2026-12-23T16:11:12.505989+00:00",
   "count": 104,
   "sources": [
     "coindesk",
@@ -11,22 +11,256 @@
   ],
   "items": [
     {
-      "id": "8745b19612a4",
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "id": "cdbad1332f57",
+      "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+      "source": "theblock",
+      "published": "2026-12-23T14:55:49+00:00",
+      "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
+      "title_es": "Ethereum Foundation tests whether AI can handle the network’s future upgrades"
+    },
+    {
+      "id": "63fb6cc71a23",
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+      "source": "decrypt",
+      "published": "2026-12-23T14:34:13+00:00",
+      "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+      "title_es": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works"
+    },
+    {
+      "id": "63aee0580371",
+      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+      "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+      "source": "decrypt",
+      "published": "2026-12-23T13:16:26+00:00",
+      "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
+      "title_es": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'"
+    },
+    {
+      "id": "d83eb72d5462",
+      "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "source": "coindesk",
+      "published": "2026-12-23T12:56:21+00:00",
+      "summary": "",
+      "title_es": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes"
+    },
+    {
+      "id": "c7ea093b657a",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "cointelegraph",
-      "published": "2026-12-22T23:02:28+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto exchange Paribu halts withdrawals after hot wallet incident\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg\" /></p><p>Paribu fo",
-      "title_es": "Crypto exchange Paribu halts withdrawals after hot wallet incident"
+      "published": "2026-12-23T12:54:54+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"UAE investor exits 49% WLFI stake ahead of US probes: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg\" /></p><p>A UA",
+      "title_es": "UAE investor exits 49% WLFI stake ahead of US probes: Report"
+    },
+    {
+      "id": "7dc34d37dda8",
+      "title": "Mark Zuckerberg’s Meta AI Predicts a Big Ethereum Rebound: Could $2,200 Happen?",
+      "link": "https://cryptonews.com/news/meta-ai-ethereum-price-prediction-2200-2027/",
+      "source": "cryptonews",
+      "published": "2026-12-23T12:43:40+00:00",
+      "summary": "<p>Meta's Llama says Ethereum could end 2027 at $2,200, with a bear case of $800 and a bull case of $4,000, as ETH trades at $1,523.</p>\n<p>The post <a href=\"https://cryptonews.com/news/meta-ai-ethereum-price-prediction-2200-2027/\">Mark Zuckerberg&#8217;s Meta AI Predicts a Big Ethereum Rebound: Cou",
+      "title_es": "Mark Zuckerberg’s Meta AI Predicts a Big Ethereum Rebound: Could $2,200 Happen?"
+    },
+    {
+      "id": "8312145352fd",
+      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+      "source": "decrypt",
+      "published": "2026-12-23T12:40:51+00:00",
+      "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+      "title_es": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room"
+    },
+    {
+      "id": "5d2bde95daa1",
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-23T12:30:44+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum devs back PQ Orbit for post-quantum consensus upgrade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg\" /></p><p>P",
+      "title_es": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade"
+    },
+    {
+      "id": "6dcbf1c5e7d6",
+      "title": "China drafts rule extending its crypto mining ban to rig production and mining pools",
+      "link": "https://cryptonews.com/news/china-ndrc-draft-mining-ban-rigs-pools/",
+      "source": "cryptonews",
+      "published": "2026-12-23T12:23:17+00:00",
+      "summary": "<p>The NDRC draft counts the import, production, sale and repair of mining machines, and running mining pools, as banned mining. Comments close January 21, 2027.</p>\n<p>The post <a href=\"https://cryptonews.com/news/china-ndrc-draft-mining-ban-rigs-pools/\">China drafts rule extending its crypto minin",
+      "title_es": "China drafts rule extending its crypto mining ban to rig production and mining pools"
+    },
+    {
+      "id": "b8cf19615ad9",
+      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "source": "coindesk",
+      "published": "2026-12-23T12:09:01+00:00",
+      "summary": "",
+      "title_es": "XRP falls 19% in a month as sellers keep the upper hand on Binance"
+    },
+    {
+      "id": "9d2f773d77ea",
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-23T11:46:08+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Paribu puts hot wallet theft at $13.6M as withdrawals resume\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg\" /></p><p>Paribu ",
+      "title_es": "Paribu puts hot wallet theft at $13.6M as withdrawals resume"
+    },
+    {
+      "id": "cb15fb79f791",
+      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+      "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+      "source": "decrypt",
+      "published": "2026-12-23T11:38:12+00:00",
+      "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
+      "title_es": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial"
+    },
+    {
+      "id": "f224fd798619",
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "source": "coindesk",
+      "published": "2026-12-23T11:05:30+00:00",
+      "summary": "",
+      "title_es": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears"
+    },
+    {
+      "id": "196579f4b930",
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-23T11:00:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"How to survive a merry little crypto interrogation this Christmas\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png\" /></p>",
+      "title_es": "How to survive a merry little crypto interrogation this Christmas"
+    },
+    {
+      "id": "5cefa024af9a",
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-23T10:44:56+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"French working group wants Paris to become a tokenized stock hub by 2030\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH3WVRMCGPMA6JBS4AXJJDK/hi-france-is-taking-steps-towards-a-cb",
+      "title_es": "French working group wants Paris to become a tokenized stock hub by 2030"
+    },
+    {
+      "id": "8304c3220728",
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+      "source": "decrypt",
+      "published": "2026-12-23T10:43:50+00:00",
+      "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+      "title_es": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts"
+    },
+    {
+      "id": "8d7e0f9bc297",
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-23T09:38:14+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin pares gains after rallying to $49K on Anthropic quantum review\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.",
+      "title_es": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review"
+    },
+    {
+      "id": "3eba7f614f53",
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-23T09:00:17+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"China takes another swing at Bitcoin mining, this time targets rig production\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg\" /></p>",
+      "title_es": "China takes another swing at Bitcoin mining, this time targets rig production"
+    },
+    {
+      "id": "82f50d01a473",
+      "title": "Circle commits $300M to Variational as Omni derivatives platform moves to Arc",
+      "link": "https://cryptonews.com/news/circle-300-million-variational-omni-arc/",
+      "source": "cryptonews",
+      "published": "2026-12-23T08:16:37+00:00",
+      "summary": "<p>Circle will pay $100 million in cash for Variational Series B stock. Up to $200 million of its joint venture contribution may be paid in Circle shares.</p>\n<p>The post <a href=\"https://cryptonews.com/news/circle-300-million-variational-omni-arc/\">Circle commits $300M to Variational as Omni deriva",
+      "title_es": "Circle commits $300M to Variational as Omni derivatives platform moves to Arc"
+    },
+    {
+      "id": "1f0718ada5f0",
+      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+      "source": "theblock",
+      "published": "2026-12-23T07:31:47+00:00",
+      "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
+      "title_es": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness"
+    },
+    {
+      "id": "a1cbfc42d8b8",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "source": "coindesk",
+      "published": "2026-12-23T06:43:02+00:00",
+      "summary": "",
+      "title_es": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found"
+    },
+    {
+      "id": "cb950ede6a63",
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "source": "coindesk",
+      "published": "2026-12-23T06:02:31+00:00",
+      "summary": "",
+      "title_es": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers"
+    },
+    {
+      "id": "243a1f156e1a",
+      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+      "source": "theblock",
+      "published": "2026-12-23T06:00:00+00:00",
+      "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+      "title_es": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more"
     },
     {
       "id": "552e43ae5e35",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "cointelegraph",
-      "published": "2026-12-22T22:41:22+00:00",
+      "published": "2026-12-23T05:57:22+00:00",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today?",
       "title_es": "Here’s what happened in crypto today"
+    },
+    {
+      "id": "b7a056691fb3",
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "source": "coindesk",
+      "published": "2026-12-23T05:21:39+00:00",
+      "summary": "",
+      "title_es": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story."
+    },
+    {
+      "id": "91979a85bf69",
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-23T04:07:23+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Governments take services offline as AI hackers threaten Christmas\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit",
+      "title_es": "Governments take services offline as AI hackers threaten Christmas"
+    },
+    {
+      "id": "641db6749991",
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-23T00:55:18+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg\" /></p><p",
+      "title_es": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’"
+    },
+    {
+      "id": "8745b19612a4",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
+      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2026-12-22T23:02:28+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto exchange Paribu to cover losses after hot wallet theft\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg\" /></p><p>Paribu confirm",
+      "title_es": "Crypto exchange Paribu to cover losses after hot wallet theft"
     },
     {
       "id": "b88b3f063d4a",
@@ -371,24 +605,6 @@
       "title_es": "House clears DEATH BETS Act; war and death ban leaves sports bets out"
     },
     {
-      "id": "c6ecc76d9389",
-      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-22T07:55:40+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ondo founder’s mother plans to hire new CEO after court victory\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAE7FC3DFBN36R2ESMNT0DFY/giving-off-office-badge.jpg\" /></p><p>Ondo Fina",
-      "title_es": "Ondo founder’s mother plans to hire new CEO after court victory"
-    },
-    {
-      "id": "fc178e590c9e",
-      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-      "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
-      "source": "coindesk",
-      "published": "2026-12-22T07:55:26+00:00",
-      "summary": "",
-      "title_es": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC"
-    },
-    {
       "id": "b23cb1e937d1",
       "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
       "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
@@ -396,33 +612,6 @@
       "published": "2026-12-22T07:43:19+00:00",
       "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
       "title_es": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger"
-    },
-    {
-      "id": "a3e5445ed79d",
-      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
-      "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
-      "source": "coindesk",
-      "published": "2026-12-22T06:27:57+00:00",
-      "summary": "",
-      "title_es": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong"
-    },
-    {
-      "id": "3c988b331dad",
-      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-      "source": "coindesk",
-      "published": "2026-12-22T05:28:05+00:00",
-      "summary": "",
-      "title_es": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years"
-    },
-    {
-      "id": "6df4f01f60bb",
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "source": "coindesk",
-      "published": "2026-12-22T05:21:53+00:00",
-      "summary": "",
-      "title_es": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs"
     },
     {
       "id": "5a0dd3b4cbf7",
@@ -434,42 +623,6 @@
       "title_es": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more"
     },
     {
-      "id": "d25aea8cc7db",
-      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-22T03:36:21+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"BitGo wins $100M ruling against Galaxy Digital over failed merger\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.",
-      "title_es": "BitGo wins $100M ruling against Galaxy Digital over failed merger"
-    },
-    {
-      "id": "9cd27ab3e06d",
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-22T00:25:54+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin wallet provider Casa warns of phishing after customer data breach\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-",
-      "title_es": "Bitcoin wallet provider Casa warns of phishing after customer data breach"
-    },
-    {
-      "id": "e3bb560597a3",
-      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-      "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-21T23:56:36+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bangladesh banks begin restoring online services after cyberattack fears\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg\" /></p><p>Dozens of lenders",
-      "title_es": "Bangladesh banks begin restoring online services after cyberattack fears"
-    },
-    {
-      "id": "01bdbaac8c4f",
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-21T23:08:15+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bank cyber incidents double in Europe as ECB flags AI, crypto risks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png\" /></p><p>An ECB ",
-      "title_es": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks"
-    },
-    {
       "id": "f8fca683124e",
       "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
       "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
@@ -479,51 +632,6 @@
       "title_es": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme"
     },
     {
-      "id": "190c7e0947a6",
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-21T21:40:33+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US Congress passes bill to ban prediction market bets on war, death\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEM226AG40V3068KPJSZ5WS/us-prediction-war.png\" /></p><p>The biparti",
-      "title_es": "US Congress passes bill to ban prediction market bets on war, death"
-    },
-    {
-      "id": "17a8e9de2be2",
-      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-21T21:00:29+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI models cast doubt on agentic payments gaining traction in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-",
-      "title_es": "AI models cast doubt on agentic payments gaining traction in 2027"
-    },
-    {
-      "id": "76d68e8ae563",
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-      "source": "coindesk",
-      "published": "2026-12-21T20:52:58+00:00",
-      "summary": "",
-      "title_es": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban"
-    },
-    {
-      "id": "018f28c8473c",
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-21T20:38:35+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"JPMorgan extends blockchain deposit services to Japanese lenders: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png\" /></p><p>The m",
-      "title_es": "JPMorgan extends blockchain deposit services to Japanese lenders: Report"
-    },
-    {
-      "id": "c798a8b7668a",
-      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-      "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-      "source": "coindesk",
-      "published": "2026-12-21T20:34:32+00:00",
-      "summary": "",
-      "title_es": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets"
-    },
-    {
       "id": "4caccc0145a6",
       "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
       "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
@@ -531,15 +639,6 @@
       "published": "2026-12-21T20:33:31+00:00",
       "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
       "title_es": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk"
-    },
-    {
-      "id": "7caf93e89eac",
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-21T19:25:26+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"BlackRock, VanEck funds rank highest in Solana token risk assessment\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg\" /></p><p>All 1",
-      "title_es": "BlackRock, VanEck funds rank highest in Solana token risk assessment"
     },
     {
       "id": "f699ef6e8077",
@@ -740,24 +839,6 @@
       "title_es": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ"
     },
     {
-      "id": "9c0d19e6d823",
-      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-      "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-      "source": "theblock",
-      "published": "2026-12-20T21:13:10+00:00",
-      "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
-      "title_es": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million"
-    },
-    {
-      "id": "eb817be0480f",
-      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-      "source": "theblock",
-      "published": "2026-12-20T18:12:08+00:00",
-      "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
-      "title_es": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’"
-    },
-    {
       "id": "018e4b98285c",
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
       "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
@@ -765,15 +846,6 @@
       "published": "2026-12-20T15:01:04+00:00",
       "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
       "title_es": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months"
-    },
-    {
-      "id": "477949b083e6",
-      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-      "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-      "source": "theblock",
-      "published": "2026-12-20T14:53:50+00:00",
-      "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
-      "title_es": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms"
     },
     {
       "id": "f2a001e06100",
@@ -857,15 +929,6 @@
       "title_es": "Coinbase Drops Identity Verification Provider After Customer Data Breach"
     },
     {
-      "id": "54d24a2395f6",
-      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "source": "decrypt",
-      "published": "2026-12-18T17:08:44+00:00",
-      "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
-      "title_es": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy"
-    },
-    {
       "id": "200d2fe2ec8e",
       "title": "Google’s Gemini AI Predicts a Monster Cardano Reversal: Could ADA Hit $0.85?",
       "link": "https://cryptonews.com/news/gemini-ai-predicts-cardano-reversal-ada-0-85/",
@@ -875,42 +938,6 @@
       "title_es": "Google’s Gemini AI Predicts a Monster Cardano Reversal: Could ADA Hit $0.85?"
     },
     {
-      "id": "5b4f70a7591b",
-      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-      "source": "decrypt",
-      "published": "2026-12-18T13:18:36+00:00",
-      "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
-      "title_es": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI"
-    },
-    {
-      "id": "30178001a4bb",
-      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-      "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-      "source": "decrypt",
-      "published": "2026-12-18T13:07:43+00:00",
-      "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
-      "title_es": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas"
-    },
-    {
-      "id": "4872ec1f5254",
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-      "source": "decrypt",
-      "published": "2026-12-18T12:55:58+00:00",
-      "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
-      "title_es": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'"
-    },
-    {
-      "id": "912fbab9cd41",
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "source": "decrypt",
-      "published": "2026-12-18T11:40:30+00:00",
-      "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-      "title_es": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'"
-    },
-    {
       "id": "699f3f2965ef",
       "title": "Kraken parent Payward plans $1 billion private-company token sales in January",
       "link": "https://cryptonews.com/news/kraken-payward-xpo-private-markets/",
@@ -918,33 +945,6 @@
       "published": "2026-12-18T10:43:59+00:00",
       "summary": "<p>xPO tokens track shares in private companies held in a Bermuda vehicle, carry no voting rights and cannot be sold in the US, EU or UK.</p>\n<p>The post <a href=\"https://cryptonews.com/news/kraken-payward-xpo-private-markets/\">Kraken parent Payward plans $1 billion private-company token sales in Ja",
       "title_es": "Kraken parent Payward plans $1 billion private-company token sales in January"
-    },
-    {
-      "id": "cc078233c880",
-      "title": "Block agrees to $964 million DOJ deal over Cash App money laundering failures",
-      "link": "https://cryptonews.com/news/block-cash-app-doj-964-million-settlement/",
-      "source": "cryptonews",
-      "published": "2026-12-18T10:43:45+00:00",
-      "summary": "<p>DOJ charged Block over Cash App's anti-money laundering failures. Block pays about $764 million in new money after a $200 million credit for 2025 settlements.</p>\n<p>The post <a href=\"https://cryptonews.com/news/block-cash-app-doj-964-million-settlement/\">Block agrees to $964 million DOJ deal ove",
-      "title_es": "Block agrees to $964 million DOJ deal over Cash App money laundering failures"
-    },
-    {
-      "id": "05751851d898",
-      "title": "Anthropic’s Claude AI Predicts a Huge Bitcoin Rebound to $55,000: Could This Happen?",
-      "link": "https://cryptonews.com/news/claude-ai-predicts-bitcoin-rebound-55000-2027/",
-      "source": "cryptonews",
-      "published": "2026-12-18T10:35:08+00:00",
-      "summary": "<p>Anthropic's Claude AI picks $55,000 as its single final number for Bitcoin on December 31, 2027, with a bear case at $24,000 and a bull case at $98,000.</p>\n<p>The post <a href=\"https://cryptonews.com/news/claude-ai-predicts-bitcoin-rebound-55000-2027/\">Anthropic&#8217;s Claude AI Predicts a Huge",
-      "title_es": "Anthropic’s Claude AI Predicts a Huge Bitcoin Rebound to $55,000: Could This Happen?"
-    },
-    {
-      "id": "86fd64a88f46",
-      "title": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
-      "link": "https://cryptonews.com/news/coinbase-stock-perpetual-futures-seven-stocks/",
-      "source": "cryptonews",
-      "published": "2026-12-17T16:07:55+00:00",
-      "summary": "<p>Coinbase launched 57 stock and ETF perps on its US derivatives exchange on December 15 and seven USDC-settled stock perps outside the US a day later.</p>\n<p>The post <a href=\"https://cryptonews.com/news/coinbase-stock-perpetual-futures-seven-stocks/\">Coinbase lists 57 stock perpetual futures for ",
-      "title_es": "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad"
     }
   ]
 }
