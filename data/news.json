@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T17:01:08.877702+00:00",
-  "count": 105,
+  "updated_at": "2027-01-02T01:46:46.193015+00:00",
+  "count": 115,
   "sources": [
     "coindesk",
     "cointelegraph",
@@ -10,6 +10,51 @@
     "cryptonews"
   ],
   "items": [
+    {
+      "id": "a005a89ccc67",
+      "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+      "source": "theblock",
+      "published": "2027-01-01T23:01:02+00:00",
+      "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+      "title_es": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points"
+    },
+    {
+      "id": "42586ed0a504",
+      "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+      "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+      "source": "theblock",
+      "published": "2027-01-01T20:04:02+00:00",
+      "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+      "title_es": "How crypto VC changed in 2026 and how liquid funds traded in a bear market"
+    },
+    {
+      "id": "64f22c7edd79",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "source": "decrypt",
+      "published": "2027-01-01T18:01:03+00:00",
+      "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+      "title_es": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026"
+    },
+    {
+      "id": "10f0f9d9bde8",
+      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+      "source": "theblock",
+      "published": "2027-01-01T18:01:02+00:00",
+      "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+      "title_es": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge"
+    },
+    {
+      "id": "bf30c42f2c62",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "cointelegraph",
+      "published": "2027-01-01T17:13:39+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Where crypto’s biggest predictions went wrong in 2026\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1SEGZH7TVJ5FQK6NTHDG0S/bitcoin-plain-background.png\" /></p><p>Rising interest ra",
+      "title_es": "Where crypto’s biggest predictions went wrong in 2026"
+    },
     {
       "id": "26f12ab9daf9",
       "title": "Bitcoin ends 2026 down 43.7%, its worst year since 2022",
@@ -416,6 +461,33 @@
       "title_es": "NSA names cryptographic algorithms at risk from AI advances"
     },
     {
+      "id": "ca83114f98e1",
+      "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-30T22:36:25+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Soars-Above-46000-as-Strategy-MSTR-and-Strive-ASST-Jump-10.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoi",
+      "title_es": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally"
+    },
+    {
+      "id": "10c183e44206",
+      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+      "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-30T22:34:33+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n",
+      "title_es": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade"
+    },
+    {
+      "id": "2c1bf022f96b",
+      "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+      "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-30T22:32:39+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Urges-Faster-Migration-to-Post-Quantum-Cryptography-After-AI-Discoveries.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bi",
+      "title_es": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s"
+    },
+    {
       "id": "fe85a4ab09e8",
       "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
       "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
@@ -596,6 +668,15 @@
       "title_es": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals"
     },
     {
+      "id": "b3cc93c21d61",
+      "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+      "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-30T16:16:26+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=",
+      "title_es": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing"
+    },
+    {
       "id": "5d56db847029",
       "title": "South Korea blocks Naver’s $11B takeover of Upbit operator Dunamu",
       "link": "https://cryptonews.com/news/south-korea-ftc-blocks-naver-dunamu-upbit-takeover/",
@@ -650,6 +731,15 @@
       "title_es": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026"
     },
     {
+      "id": "f7797844d5c2",
+      "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
+      "link": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-30T15:00:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/CFTC-Chairman-Michael-Selig-Vows-to-Appeal-Stock-Perpetuals-Halt-as-Agency-Faces-Jan.-5-Deadline.jpg\" style=\"display: block; margin: 1em auto;\" /><br />",
+      "title_es": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline"
+    },
+    {
       "id": "677a7f219918",
       "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
@@ -677,6 +767,15 @@
       "title_es": "Coinbase puts Christmas exploit loss at $87.5M, says attacker also tested other exchanges"
     },
     {
+      "id": "aa531ed2fa8e",
+      "title": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
+      "link": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-30T14:25:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-Fair-Trade-Commission-Blocks-Navers-11.4-Billion-Takeover-of-Dunamu-Citing-Competition-Risks.jpg\" style=\"display: block; margin: 1em auto;\"",
+      "title_es": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks"
+    },
+    {
       "id": "455a5e8daffd",
       "title": "Google’s Gemini AI Predicts a Monster XRP Rally to $4.75: Could This Happen?",
       "link": "https://cryptonews.com/news/gemini-ai-predicts-monster-xrp-rally-4-75/",
@@ -686,6 +785,15 @@
       "title_es": "Google’s Gemini AI Predicts a Monster XRP Rally to $4.75: Could This Happen?"
     },
     {
+      "id": "718420c063b7",
+      "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-30T13:57:01+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2025/12/Bitcoin-Price-Fights-For-90000-Despite-Fed-Rate-Cuts.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n<a href=\"https://bitcoinmagazine.com/market",
+      "title_es": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom"
+    },
+    {
       "id": "3d0f9fce70c8",
       "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
       "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -693,15 +801,6 @@
       "published": "2026-12-30T13:48:57+00:00",
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Zcash co-founder aims to make privacy proofs quantum-resistant within weeks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-",
       "title_es": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks"
-    },
-    {
-      "id": "2694ba83d636",
-      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "cointelegraph",
-      "published": "2026-12-30T13:07:52+00:00",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US judge freezes approvals for stock perps on Coinbase and Kalshi\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3A6HDFW6T23KDZCZCZ0S11/hi-court-law-judge.jpg\" /></p><p>CFTC Chairma",
-      "title_es": "US judge freezes approvals for stock perps on Coinbase and Kalshi"
     },
     {
       "id": "76e2f0e68ad3",
@@ -740,24 +839,6 @@
       "title_es": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent"
     },
     {
-      "id": "6ed749698872",
-      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-      "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-      "source": "theblock",
-      "published": "2026-12-30T09:01:02+00:00",
-      "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
-      "title_es": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama"
-    },
-    {
-      "id": "a4dbae3eb904",
-      "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
-      "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
-      "source": "theblock",
-      "published": "2026-12-30T01:07:39+00:00",
-      "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
-      "title_es": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit"
-    },
-    {
       "id": "b8e7df0563aa",
       "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
       "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
@@ -785,6 +866,24 @@
       "title_es": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets"
     },
     {
+      "id": "794d91bec07e",
+      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+      "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-29T19:50:17+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Indias-Parliamentary-Finance-Committee-Says-Country-Is-Not-Ready-for-Comprehensive-Crypto-Regulation-Urges-Review-of-30-Tax.jpg\" style=\"display: block; ",
+      "title_es": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax"
+    },
+    {
+      "id": "8ff1b60a0d40",
+      "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
+      "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-29T19:43:55+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/Judge-Halts-Single-Stock-Perpetuals-at-Coinbase-COIN-Kalshi-and-Bitnomial-Citing-Investor-Risks.jpg\" style=\"display: block; margin: 1em auto;\" /><br />\n",
+      "title_es": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks"
+    },
+    {
       "id": "44914d5857c3",
       "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
       "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
@@ -792,15 +891,6 @@
       "published": "2026-12-29T19:16:03+00:00",
       "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
       "title_es": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State"
-    },
-    {
-      "id": "639b0cf5cb92",
-      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-      "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-      "source": "theblock",
-      "published": "2026-12-29T18:54:26+00:00",
-      "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
-      "title_es": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’"
     },
     {
       "id": "b16e6af9d8bb",
@@ -846,6 +936,15 @@
       "published": "2026-12-29T16:03:26+00:00",
       "summary": "<p>Anthropic's Claude picks Ethereum over Chainlink for the end of 2027, with a $2,250 ETH base case, a $3,500 bull case and only modest conviction.</p>\n<p>The post <a href=\"https://cryptonews.com/news/claude-ai-predicts-ethereum-beats-chainlink-2027/\">Anthropic&#8217;s Claude AI Predicts a Huge Eth",
       "title_es": "Anthropic’s Claude AI Predicts a Huge Ethereum Edge Over Chainlink: Could This Happen?"
+    },
+    {
+      "id": "dec8e9d52905",
+      "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
+      "link": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
+      "source": "bitcoinmagazine",
+      "published": "2026-12-29T14:30:00+00:00",
+      "summary": "<p><a href=\"https://bitcoinmagazine.com\" rel=\"nofollow\">Bitcoin Magazine</a><br />\n<img src=\"https://bitcoinmagazine.com/wp-content/uploads/2026/12/How-Bitcoin-Backed-Loans-and-SBA-Loans-Offer-Small-Businesses-Different-Trade-Offs-on-Speed-Terms-and-Risk.jpg\" style=\"display: block; margin: 1em auto;",
+      "title_es": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk"
     },
     {
       "id": "11b14150723d",
@@ -918,15 +1017,6 @@
       "published": "2026-12-28T17:50:47+00:00",
       "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
       "title_es": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000"
-    },
-    {
-      "id": "f7a8822d556a",
-      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-      "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-      "source": "decrypt",
-      "published": "2026-12-28T16:58:01+00:00",
-      "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
-      "title_es": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash"
     },
     {
       "id": "3ba58c4a9c22",
